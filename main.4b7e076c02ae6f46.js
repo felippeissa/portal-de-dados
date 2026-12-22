@@ -1561,7 +1561,8 @@ function entrar(nome) {
   localStorage.setItem('nome_local', nome);
   localStorage.setItem(CHAVE, '1');
   sessionStorage.clear();
-  window.location.replace(window.location.pathname + window.location.hash);
+  // reload() mantém o endereço pedido; replace() com "#" não recarregava a página.
+  window.location.reload();
 }
 // Primeiro acesso: guarda só um resumo (hash) de quem já aceitou os termos, nunca o usuário ou CPF.
 const TERMOS = 'termos_aceitos_local';
