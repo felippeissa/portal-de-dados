@@ -789,7 +789,7 @@ class LocalBackendInterceptor {
       return {};
     }
     if (tem('/conjunto-dado-publicacao')) {
-      return pagina(_mock_data__WEBPACK_IMPORTED_MODULE_2__.CONJUNTOS);
+      return pagina([..._mock_data__WEBPACK_IMPORTED_MODULE_2__.CONJUNTOS].sort((a, b) => params.get('ordenacao') === 'acessados' ? b.visualizacoes - a.visualizacoes : b.dataAtualizacao.localeCompare(a.dataAtualizacao)));
     }
     if (tem('/conjunto-dado-rascunho')) {
       return pagina([]);
@@ -2425,10 +2425,24 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ });
 /* harmony import */ var _primeng_themes_aura__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @primeng/themes/aura */ 12459);
 
+// O portal usa 1rem = 10px (html { font-size: 62.5% }); o Aura foi desenhado para 1rem = 14px.
+// As medidas do tema são ampliadas para o PrimeNG não encolher.
+const ampliar = valor => {
+  if (typeof valor === 'string') {
+    return valor.replace(/(\d*\.?\d+)rem\b/g, (_, n) => `${Math.round(Number(n) * 14000) / 10000}rem`);
+  }
+  if (valor && typeof valor === 'object' && !Array.isArray(valor)) {
+    return Object.keys(valor).reduce((novo, chave) => ({
+      ...novo,
+      [chave]: ampliar(valor[chave])
+    }), {});
+  }
+  return valor;
+};
 const configPrimeng = {
   ripple: true,
   theme: {
-    preset: _primeng_themes_aura__WEBPACK_IMPORTED_MODULE_0__["default"],
+    preset: ampliar(_primeng_themes_aura__WEBPACK_IMPORTED_MODULE_0__["default"]),
     options: {
       darkModeSelector: '.layout-dark'
     }
@@ -3657,8 +3671,8 @@ class ConjuntoDadosService {
     }).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.map)(response => removerDadosPessoaisDaLista(response?.content)));
   }
   /** Retorna a resposta paginada completa — usado pela home para paginação server-side. */
-  buscarVisualizadosPaginado(page = 0, size = 9) {
-    const params = new _angular_common_http__WEBPACK_IMPORTED_MODULE_0__.HttpParams().set('page', String(page)).set('size', String(size));
+  buscarVisualizadosPaginado(page = 0, size = 9, ordenacao = 'recentes') {
+    const params = new _angular_common_http__WEBPACK_IMPORTED_MODULE_0__.HttpParams().set('page', String(page)).set('size', String(size)).set('ordenacao', ordenacao);
     return this.http.get(`${_environments_environment__WEBPACK_IMPORTED_MODULE_5__.environment.apiConjuntoDados}/buscar-visualizados`, {
       params
     }).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.map)(response => ({
@@ -13612,39 +13626,23 @@ function CardProdutoComponent_img_6_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("src", ctx_r2.tipoDataRecursoPath, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵsanitizeUrl"]);
   }
 }
-function CardProdutoComponent_div_9_Template(rf, ctx) {
+function CardProdutoComponent_span_10_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 11)(1, "span", 26);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](2, "5 conjuntos");
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "span", 26);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate2"](" ", ctx_r2.quantidadeConjuntos, " ", ctx_r2.quantidadeConjuntos === 1 ? "conjunto de dados" : "conjuntos de dados", " ");
   }
 }
-function CardProdutoComponent_div_10_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 11)(1, "span", 27);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](2, "6 conjuntos");
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
-  }
-}
-function CardProdutoComponent_div_11_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 11)(1, "span", 27);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](2, "10 conjuntos");
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
-  }
-}
-function CardProdutoComponent_div_12_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 11)(1, "span", 27);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](2, "12 conjuntos");
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
-  }
-}
-function CardProdutoComponent_img_15_Template(rf, ctx) {
+function CardProdutoComponent_img_13_Template(rf, ctx) {
   if (rf & 1) {
     const _r6 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "img", 28);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CardProdutoComponent_img_15_Template_img_click_0_listener() {
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "img", 27);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CardProdutoComponent_img_13_Template_img_click_0_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r6);
       const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
       return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r2.onLiked());
@@ -13655,11 +13653,11 @@ function CardProdutoComponent_img_15_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("src", "assets/images/indicador-liked.svg", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵsanitizeUrl"])("pTooltip", "Remover dos Favoritos");
   }
 }
-function CardProdutoComponent_img_16_Template(rf, ctx) {
+function CardProdutoComponent_img_14_Template(rf, ctx) {
   if (rf & 1) {
     const _r7 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "img", 29);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CardProdutoComponent_img_16_Template_img_click_0_listener() {
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "img", 28);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CardProdutoComponent_img_14_Template_img_click_0_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r7);
       const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
       return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r2.onLiked());
@@ -13670,9 +13668,9 @@ function CardProdutoComponent_img_16_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("src", "assets/images/indicador-unliked.svg", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵsanitizeUrl"])("pTooltip", "Adicionar aos Favoritos");
   }
 }
-function CardProdutoComponent_span_27_Template(rf, ctx) {
+function CardProdutoComponent_span_25_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "span", 30);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "span", 29);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](1);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
   }
@@ -13839,6 +13837,7 @@ class CardProdutoComponent {
         siglaOrganizacao: "siglaOrganizacao",
         like: "like",
         likes: "likes",
+        quantidadeConjuntos: "quantidadeConjuntos",
         views: "views",
         date: "date",
         dataCriacao: "dataCriacao",
@@ -13851,9 +13850,9 @@ class CardProdutoComponent {
       },
       standalone: false,
       features: [_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵNgOnChangesFeature"]],
-      decls: 32,
-      vars: 18,
-      consts: [[1, "card-custom"], [1, "image", 3, "click"], [1, "tags"], ["class", "badge", "tooltipPosition", "top", "appendTo", "body", 3, "pTooltip", 4, "ngFor", "ngForOf"], ["aria-label", "imagem do produto", 3, "src", "alt", "error", 4, "ngIf"], ["class", "image-padrao dashboard-random-image", "aria-label", "painel dashboard", 3, "src", "error", 4, "ngIf"], ["class", "image-padrao", "alt", "Imagem padr\u00E3o do produto", "aria-label", "imagem padr\u00E3o do produto", 3, "src", "error", 4, "ngIf"], [1, "p-3"], [1, "flex", "justify-content-between", "align-items-center", "mb-2"], ["class", "flex align-items-center gap-1", 4, "ngIf"], [1, "flex", "align-items-center", "gap-3"], [1, "flex", "align-items-center", "gap-1"], ["alt", "Remover dos Favoritos", "class", "cursor-pointer", "style", "filter: brightness(0) invert(1);", "tooltipPosition", "top", "appendTo", "body", 3, "src", "pTooltip", "click", 4, "ngIf"], ["alt", "Adicionar aos Favoritos", "class", "cursor-pointer", "style", "filter: brightness(0) invert(1);", "tooltipPosition", "top", "appendTo", "body", 3, "src", "pTooltip", "click", 4, "ngIf"], [1, "text-sm", "font-normal", "text-600"], ["aria-label", "visualiza\u00E7\u00F5es", "tooltipPosition", "top", "appendTo", "body", 2, "filter", "brightness(0) invert(1)", 3, "src", "pTooltip"], [1, "flex", "flex-column", "gap-2"], [1, "font-semibold", "text-900", "m-0", "line-height-3", 2, "font-size", "1.875rem !important"], ["type", "button", 1, "titulo-link", 3, "click"], ["class", "font-normal text-600", "style", "font-size: 1.25rem !important", 4, "ngIf"], [1, "text-sm", "font-normal", "text-500", "user", 2, "font-size", "1.2rem !important"], [1, "text-sm", "font-normal", "text-700", 2, "font-size", "1.2rem !important"], ["tooltipPosition", "top", "appendTo", "body", 1, "badge", 3, "pTooltip"], ["aria-label", "imagem do produto", 3, "error", "src", "alt"], ["aria-label", "painel dashboard", 1, "image-padrao", "dashboard-random-image", 3, "error", "src"], ["alt", "Imagem padr\u00E3o do produto", "aria-label", "imagem padr\u00E3o do produto", 1, "image-padrao", 3, "error", "src"], [1, "font-normal", "aberto"], [1, "font-normal", "fechado"], ["alt", "Remover dos Favoritos", "tooltipPosition", "top", "appendTo", "body", 1, "cursor-pointer", 2, "filter", "brightness(0) invert(1)", 3, "click", "src", "pTooltip"], ["alt", "Adicionar aos Favoritos", "tooltipPosition", "top", "appendTo", "body", 1, "cursor-pointer", 2, "filter", "brightness(0) invert(1)", 3, "click", "src", "pTooltip"], [1, "font-normal", "text-600", 2, "font-size", "1.25rem !important"]],
+      decls: 30,
+      vars: 15,
+      consts: [[1, "card-custom"], [1, "image", 3, "click"], [1, "tags"], ["class", "badge", "tooltipPosition", "top", "appendTo", "body", 3, "pTooltip", 4, "ngFor", "ngForOf"], ["aria-label", "imagem do produto", 3, "src", "alt", "error", 4, "ngIf"], ["class", "image-padrao dashboard-random-image", "aria-label", "painel dashboard", 3, "src", "error", 4, "ngIf"], ["class", "image-padrao", "alt", "Imagem padr\u00E3o do produto", "aria-label", "imagem padr\u00E3o do produto", 3, "src", "error", 4, "ngIf"], [1, "p-3"], [1, "flex", "justify-content-between", "align-items-center", "mb-2"], [1, "flex", "align-items-center", "gap-1"], ["class", "font-normal aberto", 4, "ngIf"], [1, "flex", "align-items-center", "gap-3"], ["alt", "Remover dos Favoritos", "class", "cursor-pointer", "style", "filter: brightness(0) invert(1);", "tooltipPosition", "top", "appendTo", "body", 3, "src", "pTooltip", "click", 4, "ngIf"], ["alt", "Adicionar aos Favoritos", "class", "cursor-pointer", "style", "filter: brightness(0) invert(1);", "tooltipPosition", "top", "appendTo", "body", 3, "src", "pTooltip", "click", 4, "ngIf"], [1, "text-sm", "font-normal", "text-600"], ["aria-label", "visualiza\u00E7\u00F5es", "tooltipPosition", "top", "appendTo", "body", 2, "filter", "brightness(0) invert(1)", 3, "src", "pTooltip"], [1, "flex", "flex-column", "gap-2"], [1, "font-semibold", "text-900", "m-0", "line-height-3", 2, "font-size", "1.875rem !important"], ["type", "button", 1, "titulo-link", 3, "click"], ["class", "font-normal text-600", "style", "font-size: 1.25rem !important", 4, "ngIf"], [1, "text-sm", "font-normal", "text-500", "user", 2, "font-size", "1.2rem !important"], [1, "text-sm", "font-normal", "text-700", 2, "font-size", "1.2rem !important"], ["tooltipPosition", "top", "appendTo", "body", 1, "badge", 3, "pTooltip"], ["aria-label", "imagem do produto", 3, "error", "src", "alt"], ["aria-label", "painel dashboard", 1, "image-padrao", "dashboard-random-image", 3, "error", "src"], ["alt", "Imagem padr\u00E3o do produto", "aria-label", "imagem padr\u00E3o do produto", 1, "image-padrao", 3, "error", "src"], [1, "font-normal", "aberto"], ["alt", "Remover dos Favoritos", "tooltipPosition", "top", "appendTo", "body", 1, "cursor-pointer", 2, "filter", "brightness(0) invert(1)", 3, "click", "src", "pTooltip"], ["alt", "Adicionar aos Favoritos", "tooltipPosition", "top", "appendTo", "body", 1, "cursor-pointer", 2, "filter", "brightness(0) invert(1)", 3, "click", "src", "pTooltip"], [1, "font-normal", "text-600", 2, "font-size", "1.25rem !important"]],
       template: function CardProdutoComponent_Template(rf, ctx) {
         if (rf & 1) {
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 0)(1, "div", 1);
@@ -13865,29 +13864,30 @@ class CardProdutoComponent {
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](4, CardProdutoComponent_img_4_Template, 1, 3, "img", 4)(5, CardProdutoComponent_img_5_Template, 1, 1, "img", 5)(6, CardProdutoComponent_img_6_Template, 1, 1, "img", 6);
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](7, "div", 7)(8, "div", 8);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](9, CardProdutoComponent_div_9_Template, 3, 0, "div", 9)(10, CardProdutoComponent_div_10_Template, 3, 0, "div", 9)(11, CardProdutoComponent_div_11_Template, 3, 0, "div", 9)(12, CardProdutoComponent_div_12_Template, 3, 0, "div", 9);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](13, "div", 10)(14, "div", 11);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](15, CardProdutoComponent_img_15_Template, 1, 2, "img", 12)(16, CardProdutoComponent_img_16_Template, 1, 2, "img", 13);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](17, "span", 14);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](18);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](7, "div", 7)(8, "div", 8)(9, "div", 9);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](10, CardProdutoComponent_span_10_Template, 2, 2, "span", 10);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](11, "div", 11)(12, "div", 9);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](13, CardProdutoComponent_img_13_Template, 1, 2, "img", 12)(14, CardProdutoComponent_img_14_Template, 1, 2, "img", 13);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](15, "span", 14);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](16);
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](19, "div", 11);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](20, "img", 15);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](21, "span", 14);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](22);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](17, "div", 9);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](18, "img", 15);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](19, "span", 14);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](20);
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()()()();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](23, "div", 16)(24, "h3", 17)(25, "button", 18);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CardProdutoComponent_Template_button_click_25_listener() {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](21, "div", 16)(22, "h3", 17)(23, "button", 18);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CardProdutoComponent_Template_button_click_23_listener() {
             return ctx.onShowDetail();
           });
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](26);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](24);
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](27, CardProdutoComponent_span_27_Template, 2, 1, "span", 19);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](28, "div", 20);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](25, CardProdutoComponent_span_25_Template, 2, 1, "span", 19);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](26, "div", 20);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](27);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](28, "span", 21);
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](29);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](30, "span", 21);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](31);
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()()()()();
         }
         if (rf & 2) {
@@ -13899,14 +13899,8 @@ class CardProdutoComponent {
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", !ctx.urlLogo && ctx.shouldShowRandomImage());
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", !ctx.urlLogo && !ctx.shouldShowRandomImage() && ctx.shouldShowDefaultImage());
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](3);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx.classificacao === 1);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx.classificacao === 2);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx.classificacao === 3);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx.classificacao === 4);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx.quantidadeConjuntos != null);
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](3);
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx.like);
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
@@ -16750,31 +16744,16 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function OptionsButtonComponent_div_1_ng_template_2_span_2_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "span", 6);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-  }
-  if (rf & 2) {
-    const option_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2).$implicit;
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", option_r2.quantity, " ");
-  }
-}
 function OptionsButtonComponent_div_1_ng_template_2_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "span", 4);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](1);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](2, OptionsButtonComponent_div_1_ng_template_2_span_2_Template, 2, 1, "span", 5);
   }
   if (rf & 2) {
     const option_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](option_r2.name);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", option_r2.quantity != null);
   }
 }
 function OptionsButtonComponent_div_1_Template(rf, ctx) {
@@ -16786,7 +16765,7 @@ function OptionsButtonComponent_div_1_Template(rf, ctx) {
       const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
       return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r2.selectOption(option_r2));
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](2, OptionsButtonComponent_div_1_ng_template_2_Template, 3, 2, "ng-template", 3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](2, OptionsButtonComponent_div_1_ng_template_2_Template, 2, 1, "ng-template", 3);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
   }
   if (rf & 2) {
@@ -16851,7 +16830,7 @@ class OptionsButtonComponent {
       features: [_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵNgOnChangesFeature"]],
       decls: 2,
       vars: 1,
-      consts: [[1, "container"], [4, "ngFor", "ngForOf"], [3, "click"], ["pTemplate", "content"], [1, "option-label"], ["class", "option-quantity", 4, "ngIf"], [1, "option-quantity"]],
+      consts: [[1, "container"], [4, "ngFor", "ngForOf"], [3, "click"], ["pTemplate", "content"], [1, "option-label"]],
       template: function OptionsButtonComponent_Template(rf, ctx) {
         if (rf & 1) {
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 0);
@@ -16863,7 +16842,7 @@ class OptionsButtonComponent {
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngForOf", ctx.internalOptions);
         }
       },
-      dependencies: [_angular_common__WEBPACK_IMPORTED_MODULE_1__.NgForOf, _angular_common__WEBPACK_IMPORTED_MODULE_1__.NgIf, primeng_button__WEBPACK_IMPORTED_MODULE_2__.Button, primeng_api__WEBPACK_IMPORTED_MODULE_3__.PrimeTemplate],
+      dependencies: [_angular_common__WEBPACK_IMPORTED_MODULE_1__.NgForOf, primeng_button__WEBPACK_IMPORTED_MODULE_2__.Button, primeng_api__WEBPACK_IMPORTED_MODULE_3__.PrimeTemplate],
       styles: ["@charset \"UTF-8\";\n.container[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  gap: 0.4rem;\n  flex-wrap: nowrap;\n  width: max-content;\n}\n\n  p-button.outline-option-button .p-button, \n  p-button.outline-option-button-active .p-button {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  min-width: 9.2rem;\n  min-height: 4.6rem;\n  border-radius: 10rem;\n  padding: 0.8rem 1.2rem;\n  font-weight: 600;\n  font-size: 1.4rem;\n  line-height: 1;\n  white-space: nowrap;\n}\n\n  p-button.outline-option-button .p-button {\n  background: transparent !important;\n  border: none !important;\n  color: #000000 !important;\n}\n\n  p-button.outline-option-button-active .p-button {\n  background: #f5f5f5 !important;\n  border: 0.1rem solid #e3e3e3 !important;\n  color: #000000 !important;\n}\n\n\n\n  p-button.outline-option-button .p-button .p-button-label, \n  p-button.outline-option-button-active .p-button .p-button-label {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.5rem;\n  flex: unset;\n  font-weight: inherit;\n  font-size: inherit;\n}\n\n.option-label[_ngcontent-%COMP%] {\n  font-size: inherit;\n  line-height: 1;\n  white-space: nowrap;\n}\n\n.option-quantity[_ngcontent-%COMP%] {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  min-width: 1.8rem;\n  height: 1.8rem;\n  padding: 0 0.5rem;\n  background-color: rgba(0, 0, 0, 0.12);\n  border-radius: 10rem;\n  font-size: 1.1rem;\n  font-weight: 600;\n  line-height: 1;\n  flex-shrink: 0;\n}"]
     });
   }
@@ -17555,25 +17534,6 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function SearchSelectComponent_div_3_span_3_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "span", 7);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-  }
-  if (rf & 2) {
-    const option_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](option_r2.quantity);
-  }
-}
-function SearchSelectComponent_div_3_span_4_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "span", 7);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](1, "+99");
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-  }
-}
 function SearchSelectComponent_div_3_Template(rf, ctx) {
   if (rf & 1) {
     const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
@@ -17595,9 +17555,7 @@ function SearchSelectComponent_div_3_Template(rf, ctx) {
     });
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "span", 5);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](3, SearchSelectComponent_div_3_span_3_Template, 2, 1, "span", 6)(4, SearchSelectComponent_div_3_span_4_Template, 2, 0, "span", 6);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
   }
   if (rf & 2) {
     let tmp_4_0;
@@ -17606,13 +17564,9 @@ function SearchSelectComponent_div_3_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵclassProp"]("selected", option_r2.selected === true);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate"]("pTooltip", option_r2.name);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("tooltipDisabled", ((tmp_4_0 = option_r2.name == null ? null : option_r2.name.length) !== null && tmp_4_0 !== undefined ? tmp_4_0 : 0) <= ctx_r2.MAX_LENGTH);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵattribute"]("aria-checked", option_r2.selected === true)("aria-label", option_r2.name + (option_r2.quantity != null ? " (" + option_r2.quantity + ")" : ""));
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵattribute"]("aria-checked", option_r2.selected === true)("aria-label", option_r2.name);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r2.getName(option_r2.name), " ");
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", option_r2.quantity < 100);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", option_r2.quantity > 99);
   }
 }
 class SearchSelectComponent {
@@ -17687,7 +17641,7 @@ class SearchSelectComponent {
       }]), _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵNgOnChangesFeature"]],
       decls: 4,
       vars: 3,
-      consts: [[1, "search-select"], ["type", "text", "aria-label", "Pesquisar op\u00E7\u00F5es", "placeholder", "Pesquisar", 1, "form-control", 3, "ngModelChange", "input", "blur", "ngClass", "ngModel"], ["role", "group", 1, "options-list"], ["class", "option", "role", "checkbox", "tabindex", "0", "tooltipPosition", "top", "tooltipStyleClass", "custom-tooltip", 3, "selected", "pTooltip", "tooltipDisabled", "keydown.enter", "keydown.space", "click", 4, "ngFor", "ngForOf"], ["role", "checkbox", "tabindex", "0", "tooltipPosition", "top", "tooltipStyleClass", "custom-tooltip", 1, "option", 3, "keydown.enter", "keydown.space", "click", "pTooltip", "tooltipDisabled"], [1, "label"], ["class", "quantity", 4, "ngIf"], [1, "quantity"]],
+      consts: [[1, "search-select"], ["type", "text", "aria-label", "Pesquisar op\u00E7\u00F5es", "placeholder", "Pesquisar", 1, "form-control", 3, "ngModelChange", "input", "blur", "ngClass", "ngModel"], ["role", "group", 1, "options-list"], ["class", "option", "role", "checkbox", "tabindex", "0", "tooltipPosition", "top", "tooltipStyleClass", "custom-tooltip", 3, "selected", "pTooltip", "tooltipDisabled", "keydown.enter", "keydown.space", "click", 4, "ngFor", "ngForOf"], ["role", "checkbox", "tabindex", "0", "tooltipPosition", "top", "tooltipStyleClass", "custom-tooltip", 1, "option", 3, "keydown.enter", "keydown.space", "click", "pTooltip", "tooltipDisabled"], [1, "label"]],
       template: function SearchSelectComponent_Template(rf, ctx) {
         if (rf & 1) {
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 0)(1, "input", 1);
@@ -17702,7 +17656,7 @@ class SearchSelectComponent {
           });
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](2, "div", 2);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](3, SearchSelectComponent_div_3_Template, 5, 9, "div", 3);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](3, SearchSelectComponent_div_3_Template, 3, 7, "div", 3);
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
         }
         if (rf & 2) {
@@ -17713,7 +17667,7 @@ class SearchSelectComponent {
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngForOf", ctx.filteredOptions);
         }
       },
-      dependencies: [_angular_common__WEBPACK_IMPORTED_MODULE_2__.NgClass, _angular_common__WEBPACK_IMPORTED_MODULE_2__.NgForOf, _angular_common__WEBPACK_IMPORTED_MODULE_2__.NgIf, primeng_tooltip__WEBPACK_IMPORTED_MODULE_3__.Tooltip, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.DefaultValueAccessor, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgModel],
+      dependencies: [_angular_common__WEBPACK_IMPORTED_MODULE_2__.NgClass, _angular_common__WEBPACK_IMPORTED_MODULE_2__.NgForOf, primeng_tooltip__WEBPACK_IMPORTED_MODULE_3__.Tooltip, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.DefaultValueAccessor, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgModel],
       styles: [".search-select[_ngcontent-%COMP%] {\n  position: relative;\n  width: 28.2rem;\n}\n\ninput[_ngcontent-%COMP%] {\n  width: 100%;\n  padding: 8px;\n  box-sizing: border-box;\n}\n\n.options-list[_ngcontent-%COMP%] {\n  height: 24.4rem; \n\n  overflow-y: auto;\n  margin-top: 0.2rem;\n  border: 0;\n  border-radius: 4px;\n}\n\n.option[_ngcontent-%COMP%] {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 8px 12px;\n  margin: 0.4rem;\n  border-radius: 0.7rem;\n  background-color: #fafafa;\n  border: 0.1rem solid #efefef;\n  cursor: pointer;\n  height: 4.4rem;\n  transition: background-color 0.2s;\n}\n\n.option[_ngcontent-%COMP%]:hover {\n  background-color: #e0e0e0;\n}\n\n.option.selected[_ngcontent-%COMP%] {\n  background-color: #02653e;\n  color: white;\n}\n.option.selected[_ngcontent-%COMP%]   .label[_ngcontent-%COMP%] {\n  flex: 1;\n  text-align: left;\n  font-size: 1.4rem;\n  font-weight: 400;\n  color: #e6f4ee;\n}\n.option.selected[_ngcontent-%COMP%]   .quantity[_ngcontent-%COMP%] {\n  background-color: #f2f5f8;\n  border-radius: 10rem;\n  padding: 4px 10px;\n  font-size: 1.6rem;\n  font-weight: 600;\n  color: #02653e;\n  text-align: center;\n}\n\n.label[_ngcontent-%COMP%] {\n  flex: 1;\n  text-align: left;\n  font-size: 1.4rem;\n  font-weight: 400;\n  color: #0f0f0f;\n}\n\n.quantity[_ngcontent-%COMP%] {\n  background-color: #809fb8;\n  border-radius: 10rem;\n  padding: 4px 10px;\n  font-size: 1.6rem;\n  font-weight: 600;\n  color: #fdfdfd;\n  text-align: center;\n}"]
     });
   }

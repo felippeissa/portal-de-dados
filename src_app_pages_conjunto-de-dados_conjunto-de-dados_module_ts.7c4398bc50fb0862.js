@@ -1,6 +1,1069 @@
 "use strict";
 (self["webpackChunkultima_cli"] = self["webpackChunkultima_cli"] || []).push([["src_app_pages_conjunto-de-dados_conjunto-de-dados_module_ts"],{
 
+/***/ 43250
+/*!******************************************************!*\
+  !*** ./src/app/local/ds/ds-componentes.component.ts ***!
+  \******************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   DsComponentesComponent: () => (/* binding */ DsComponentesComponent)
+/* harmony export */ });
+/* harmony import */ var _angular_common__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @angular/common */ 16213);
+/* harmony import */ var _angular_forms__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @angular/forms */ 89417);
+/* harmony import */ var primeng_api__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! primeng/api */ 5779);
+/* harmony import */ var primeng_accordion__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! primeng/accordion */ 92637);
+/* harmony import */ var primeng_autocomplete__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! primeng/autocomplete */ 8537);
+/* harmony import */ var primeng_avatar__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! primeng/avatar */ 9114);
+/* harmony import */ var primeng_breadcrumb__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! primeng/breadcrumb */ 7362);
+/* harmony import */ var primeng_button__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! primeng/button */ 81141);
+/* harmony import */ var primeng_calendar__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! primeng/calendar */ 61003);
+/* harmony import */ var primeng_carousel__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! primeng/carousel */ 16743);
+/* harmony import */ var primeng_checkbox__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! primeng/checkbox */ 65430);
+/* harmony import */ var primeng_chips__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! primeng/chips */ 29322);
+/* harmony import */ var primeng_dialog__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! primeng/dialog */ 86781);
+/* harmony import */ var primeng_dropdown__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! primeng/dropdown */ 88150);
+/* harmony import */ var primeng_editor__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! primeng/editor */ 21142);
+/* harmony import */ var primeng_inputmask__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! primeng/inputmask */ 84635);
+/* harmony import */ var primeng_inputswitch__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! primeng/inputswitch */ 41631);
+/* harmony import */ var primeng_inputtext__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! primeng/inputtext */ 22242);
+/* harmony import */ var primeng_messages__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! primeng/messages */ 52609);
+/* harmony import */ var primeng_multiselect__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! primeng/multiselect */ 56296);
+/* harmony import */ var primeng_panelmenu__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! primeng/panelmenu */ 65336);
+/* harmony import */ var primeng_password__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! primeng/password */ 84502);
+/* harmony import */ var primeng_progressspinner__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! primeng/progressspinner */ 7515);
+/* harmony import */ var primeng_radiobutton__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! primeng/radiobutton */ 494);
+/* harmony import */ var primeng_ripple__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! primeng/ripple */ 10563);
+/* harmony import */ var primeng_sidebar__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(/*! primeng/sidebar */ 85875);
+/* harmony import */ var primeng_skeleton__WEBPACK_IMPORTED_MODULE_26__ = __webpack_require__(/*! primeng/skeleton */ 65716);
+/* harmony import */ var primeng_table__WEBPACK_IMPORTED_MODULE_27__ = __webpack_require__(/*! primeng/table */ 50091);
+/* harmony import */ var primeng_tabview__WEBPACK_IMPORTED_MODULE_28__ = __webpack_require__(/*! primeng/tabview */ 74945);
+/* harmony import */ var primeng_tag__WEBPACK_IMPORTED_MODULE_29__ = __webpack_require__(/*! primeng/tag */ 20935);
+/* harmony import */ var primeng_textarea__WEBPACK_IMPORTED_MODULE_30__ = __webpack_require__(/*! primeng/textarea */ 70063);
+/* harmony import */ var primeng_toast__WEBPACK_IMPORTED_MODULE_31__ = __webpack_require__(/*! primeng/toast */ 69998);
+/* harmony import */ var primeng_tooltip__WEBPACK_IMPORTED_MODULE_32__ = __webpack_require__(/*! primeng/tooltip */ 38542);
+/* harmony import */ var src_app_shared_shared_module__WEBPACK_IMPORTED_MODULE_33__ = __webpack_require__(/*! src/app/shared/shared.module */ 93887);
+/* harmony import */ var _mock_data__WEBPACK_IMPORTED_MODULE_34__ = __webpack_require__(/*! ../mock-data */ 42491);
+/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_35__ = __webpack_require__(/*! @angular/core */ 17705);
+/* harmony import */ var _shared_components_estado_lista_estado_lista_component__WEBPACK_IMPORTED_MODULE_36__ = __webpack_require__(/*! ../../shared/components/estado-lista/estado-lista.component */ 44523);
+/* harmony import */ var _shared_components_card_card_component__WEBPACK_IMPORTED_MODULE_37__ = __webpack_require__(/*! ../../shared/components/card/card.component */ 29947);
+/* harmony import */ var _shared_components_card_perfil_card_perfil_component__WEBPACK_IMPORTED_MODULE_38__ = __webpack_require__(/*! ../../shared/components/card-perfil/card-perfil.component */ 38861);
+/* harmony import */ var _shared_components_input_textarea_input_textarea_component__WEBPACK_IMPORTED_MODULE_39__ = __webpack_require__(/*! ../../shared/components/input-textarea/input-textarea.component */ 55265);
+/* harmony import */ var _shared_components_card_departamento_card_departamento_component__WEBPACK_IMPORTED_MODULE_40__ = __webpack_require__(/*! ../../shared/components/card-departamento/card-departamento.component */ 4437);
+/* harmony import */ var _shared_components_card_produto_card_produto_component__WEBPACK_IMPORTED_MODULE_41__ = __webpack_require__(/*! ../../shared/components/card-produto/card-produto.component */ 395);
+/* harmony import */ var _shared_components_card_orgao_card_orgao_component__WEBPACK_IMPORTED_MODULE_42__ = __webpack_require__(/*! ../../shared/components/card-orgao/card-orgao.component */ 34361);
+/* harmony import */ var _shared_components_options_button_options_button_component__WEBPACK_IMPORTED_MODULE_43__ = __webpack_require__(/*! ../../shared/components/options-button/options-button.component */ 30629);
+/* harmony import */ var _shared_components_input_text_input_text_component__WEBPACK_IMPORTED_MODULE_44__ = __webpack_require__(/*! ../../shared/components/input-text/input-text.component */ 17595);
+/* harmony import */ var _shared_components_card_noticia_card_noticia_component__WEBPACK_IMPORTED_MODULE_45__ = __webpack_require__(/*! ../../shared/components/card-noticia/card-noticia.component */ 17735);
+/* harmony import */ var _shared_components_selected_tags_selected_tags_component__WEBPACK_IMPORTED_MODULE_46__ = __webpack_require__(/*! ../../shared/components/selected-tags/selected-tags.component */ 7597);
+/* harmony import */ var _shared_components_search_select_search_select_component__WEBPACK_IMPORTED_MODULE_47__ = __webpack_require__(/*! ../../shared/components/search-select/search-select.component */ 8613);
+/* harmony import */ var _shared_components_card_detalhe_usuario_card_detalhe_usuario_component__WEBPACK_IMPORTED_MODULE_48__ = __webpack_require__(/*! ../../shared/components/card-detalhe-usuario/card-detalhe-usuario.component */ 64045);
+/* harmony import */ var _shared_components_card_recurso_card_recurso_component__WEBPACK_IMPORTED_MODULE_49__ = __webpack_require__(/*! ../../shared/components/card-recurso/card-recurso.component */ 35095);
+/* harmony import */ var _shared_components_breadcrumbs_breadcrumbs_component__WEBPACK_IMPORTED_MODULE_50__ = __webpack_require__(/*! ../../shared/components/breadcrumbs/breadcrumbs.component */ 14125);
+/* harmony import */ var _shared_components_accordion_accordion_component__WEBPACK_IMPORTED_MODULE_51__ = __webpack_require__(/*! ../../shared/components/accordion/accordion.component */ 12957);
+/* harmony import */ var _shared_components_badges_badges_component__WEBPACK_IMPORTED_MODULE_52__ = __webpack_require__(/*! ../../shared/components/badges/badges.component */ 12607);
+/* harmony import */ var _shared_components_recurso_meta_recurso_meta_component__WEBPACK_IMPORTED_MODULE_53__ = __webpack_require__(/*! ../../shared/components/recurso-meta/recurso-meta.component */ 62789);
+/* harmony import */ var _shared_components_card_usuario_card_usuario_component__WEBPACK_IMPORTED_MODULE_54__ = __webpack_require__(/*! ../../shared/components/card-usuario/card-usuario.component */ 59125);
+/* harmony import */ var _shared_components_card_solicitacao_card_solicitacao_component__WEBPACK_IMPORTED_MODULE_55__ = __webpack_require__(/*! ../../shared/components/card-solicitacao/card-solicitacao.component */ 54263);
+/* harmony import */ var _shared_components_indicators_indicators_component__WEBPACK_IMPORTED_MODULE_56__ = __webpack_require__(/*! ../../shared/components/indicators/indicators.component */ 9719);
+/* harmony import */ var _shared_components_pagination_pagination_component__WEBPACK_IMPORTED_MODULE_57__ = __webpack_require__(/*! ../../shared/components/pagination/pagination.component */ 94815);
+/* harmony import */ var _shared_components_card_favoritos_card_favoritos_component__WEBPACK_IMPORTED_MODULE_58__ = __webpack_require__(/*! ../../shared/components/card-favoritos/card-favoritos.component */ 10915);
+// Catálogo dos componentes usados no portal. Fora do menu: só se chega pelo endereço /conjuntodedados/ds.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+const _c0 = () => ({
+  height: "160px"
+});
+const _c1 = () => ({
+  width: "480px"
+});
+const _c2 = () => ({
+  width: "48px",
+  height: "48px"
+});
+const _c3 = () => ["CSV", "API", "Painel"];
+const _c4 = () => ["CSV"];
+const _c5 = () => ["Primeiro item"];
+function DsComponentesComponent_button_4_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵgetCurrentView"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](0, "button", 131);
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵlistener"]("click", function DsComponentesComponent_button_4_Template_button_click_0_listener() {
+      const n_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵrestoreView"](_r1).$implicit;
+      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵresetView"](ctx_r2.ir(n_r2.id));
+    });
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const n_r2 = ctx.$implicit;
+    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵclassProp"]("ativo", ctx_r2.ativo === n_r2.id);
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtextInterpolate"](n_r2.titulo);
+  }
+}
+function DsComponentesComponent_button_7_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r4 = _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵgetCurrentView"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](0, "button", 131);
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵlistener"]("click", function DsComponentesComponent_button_7_Template_button_click_0_listener() {
+      const n_r5 = _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵrestoreView"](_r4).$implicit;
+      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵresetView"](ctx_r2.ir(n_r5.id));
+    });
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const n_r5 = ctx.$implicit;
+    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵclassProp"]("ativo", ctx_r2.ativo === n_r5.id);
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtextInterpolate"](n_r5.titulo);
+  }
+}
+function DsComponentesComponent_ng_template_99_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](0, "tr")(1, "th", 132);
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](2, "Conjunto ");
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](3, "p-sortIcon", 133);
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](4, "th");
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](5, "\u00D3rg\u00E3o");
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](6, "th");
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](7, "Classifica\u00E7\u00E3o");
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+  }
+}
+function DsComponentesComponent_ng_template_100_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](0, "tr")(1, "td");
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](3, "td");
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](5, "td");
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](6, "p-tag", 134);
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+  }
+  if (rf & 2) {
+    const l_r6 = ctx.$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtextInterpolate"](l_r6.titulo);
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtextInterpolate"](l_r6.siglaOrganizacao);
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("value", l_r6.classificacaoDescricao);
+  }
+}
+function DsComponentesComponent_ng_template_129_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](0, "div", 135);
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const l_r7 = ctx.$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtextInterpolate"](l_r7.titulo);
+  }
+}
+function DsComponentesComponent_ng_template_306_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](0, "Conte\u00FAdo do item.");
+  }
+}
+class DsComponentesComponent {
+  constructor(mensagem) {
+    this.mensagem = mensagem;
+    this.menuPrimeng = [{
+      'id': 'botao',
+      'titulo': 'Botão'
+    }, {
+      'id': 'texto',
+      'titulo': 'Campo de texto'
+    }, {
+      'id': 'area',
+      'titulo': 'Área de texto'
+    }, {
+      'id': 'mascara',
+      'titulo': 'Campo com máscara'
+    }, {
+      'id': 'senha',
+      'titulo': 'Senha'
+    }, {
+      'id': 'autocomplete',
+      'titulo': 'Autocompletar'
+    }, {
+      'id': 'chips',
+      'titulo': 'Tags digitadas'
+    }, {
+      'id': 'data',
+      'titulo': 'Data'
+    }, {
+      'id': 'lista',
+      'titulo': 'Lista suspensa'
+    }, {
+      'id': 'multi',
+      'titulo': 'Seleção múltipla'
+    }, {
+      'id': 'marcacao',
+      'titulo': 'Caixa de marcação'
+    }, {
+      'id': 'radio',
+      'titulo': 'Escolha única'
+    }, {
+      'id': 'chave',
+      'titulo': 'Chave liga/desliga'
+    }, {
+      'id': 'editor',
+      'titulo': 'Editor de texto'
+    }, {
+      'id': 'tabela',
+      'titulo': 'Tabela'
+    }, {
+      'id': 'etiqueta',
+      'titulo': 'Etiqueta'
+    }, {
+      'id': 'avatar',
+      'titulo': 'Avatar'
+    }, {
+      'id': 'caminho',
+      'titulo': 'Trilha (PrimeNG)'
+    }, {
+      'id': 'menu',
+      'titulo': 'Menu em painéis'
+    }, {
+      'id': 'carrossel',
+      'titulo': 'Carrossel'
+    }, {
+      'id': 'abas',
+      'titulo': 'Abas'
+    }, {
+      'id': 'sanfona',
+      'titulo': 'Painel recolhível'
+    }, {
+      'id': 'janela',
+      'titulo': 'Janela'
+    }, {
+      'id': 'lateral',
+      'titulo': 'Painel lateral'
+    }, {
+      'id': 'toast',
+      'titulo': 'Toast'
+    }, {
+      'id': 'mensagem',
+      'titulo': 'Mensagem na página'
+    }, {
+      'id': 'carregando',
+      'titulo': 'Carregamento'
+    }, {
+      'id': 'dica',
+      'titulo': 'Dica (tooltip)'
+    }];
+    this.menuPortal = [{
+      'id': 'p-trilha',
+      'titulo': 'Trilha do portal'
+    }, {
+      'id': 'p-badges',
+      'titulo': 'Selos'
+    }, {
+      'id': 'p-tags',
+      'titulo': 'Tags selecionadas'
+    }, {
+      'id': 'p-busca',
+      'titulo': 'Lista com busca'
+    }, {
+      'id': 'p-botoes',
+      'titulo': 'Botão de opções'
+    }, {
+      'id': 'p-input',
+      'titulo': 'Campo do portal'
+    }, {
+      'id': 'p-textarea',
+      'titulo': 'Área de texto do portal'
+    }, {
+      'id': 'p-paginacao',
+      'titulo': 'Paginação'
+    }, {
+      'id': 'p-estados',
+      'titulo': 'Estados de lista'
+    }, {
+      'id': 'p-meta',
+      'titulo': 'Dados do recurso'
+    }, {
+      'id': 'p-indicador',
+      'titulo': 'Indicador'
+    }, {
+      'id': 'p-card',
+      'titulo': 'Card'
+    }, {
+      'id': 'p-card-dep',
+      'titulo': 'Card de conjunto'
+    }, {
+      'id': 'p-card-fav',
+      'titulo': 'Card de favorito'
+    }, {
+      'id': 'p-card-prod',
+      'titulo': 'Card de produto'
+    }, {
+      'id': 'p-card-orgao',
+      'titulo': 'Card de órgão'
+    }, {
+      'id': 'p-card-perfil',
+      'titulo': 'Card de perfil'
+    }, {
+      'id': 'p-card-noticia',
+      'titulo': 'Card de notícia'
+    }, {
+      'id': 'p-card-recurso',
+      'titulo': 'Card de recurso'
+    }, {
+      'id': 'p-card-solic',
+      'titulo': 'Card de solicitação'
+    }, {
+      'id': 'p-card-usuario',
+      'titulo': 'Card de usuário'
+    }, {
+      'id': 'p-card-det',
+      'titulo': 'Card de detalhe do usuário'
+    }, {
+      'id': 'p-sanfona',
+      'titulo': 'Painel recolhível do portal'
+    }];
+    this.ativo = '';
+    this.item = _mock_data__WEBPACK_IMPORTED_MODULE_34__.CONJUNTOS[0];
+    this.produto = _mock_data__WEBPACK_IMPORTED_MODULE_34__.PRODUTOS[0];
+    this.solicitacao = _mock_data__WEBPACK_IMPORTED_MODULE_34__.SOLICITACOES[0];
+    this.linhas = _mock_data__WEBPACK_IMPORTED_MODULE_34__.CONJUNTOS.slice(0, 12);
+    this.usuario = (0,_mock_data__WEBPACK_IMPORTED_MODULE_34__.usuarioLocal)();
+    this.opcoes = [{
+      nome: 'Saúde'
+    }, {
+      nome: 'Educação'
+    }, {
+      nome: 'Mobilidade'
+    }];
+    this.opcoesBusca = [{
+      code: 1,
+      name: 'Saúde'
+    }, {
+      code: 2,
+      name: 'Educação'
+    }, {
+      code: 3,
+      name: 'Mobilidade'
+    }];
+    this.selecionadas = [{
+      id: 1,
+      label: 'Saúde'
+    }, {
+      id: 2,
+      label: 'CSV'
+    }];
+    this.migalhas = [{
+      label: 'Conjuntos de dados'
+    }, {
+      label: 'Componentes'
+    }];
+    this.trilha = [{
+      label: 'Conjuntos de dados'
+    }, {
+      label: 'Componentes'
+    }];
+    this.inicio = {
+      icon: 'pi pi-home'
+    };
+    this.menu = [{
+      label: 'Conjuntos de dados',
+      icon: 'pi pi-database',
+      items: [{
+        label: 'Publicados'
+      }, {
+        label: 'Rascunhos'
+      }]
+    }, {
+      label: 'Produtos',
+      icon: 'pi pi-box',
+      items: [{
+        label: 'Todos'
+      }]
+    }];
+    this.mensagens = [{
+      severity: 'info',
+      summary: 'Informação',
+      detail: 'Mensagem exibida dentro da página.'
+    }];
+    this.campo = new _angular_forms__WEBPACK_IMPORTED_MODULE_1__.FormControl('');
+    this.busca = '';
+    this.sugestoes = [];
+    this.tags = ['dados', 'saúde'];
+    this.data = new Date(2026, 11, 22);
+    this.escolha = null;
+    this.escolhas = [];
+    this.marcado = true;
+    this.radio = 'a';
+    this.ligado = true;
+    this.conteudo = '<p>Texto com <strong>formatação</strong>.</p>';
+    this.janela = false;
+    this.lateral = false;
+    this.pagina = 1;
+  }
+  removerTag(tag) {
+    this.selecionadas = this.selecionadas.filter(t => t.id !== tag.id);
+  }
+  ir(id) {
+    this.ativo = id;
+    document.getElementById('ds-' + id)?.scrollIntoView({
+      behavior: 'smooth'
+    });
+  }
+  sugerir(evento) {
+    const termo = evento.query.toLowerCase();
+    this.sugestoes = _mock_data__WEBPACK_IMPORTED_MODULE_34__.CONJUNTOS.map(c => c.titulo).filter(t => t.toLowerCase().includes(termo));
+  }
+  avisar(severity, summary) {
+    this.mensagem.add({
+      key: 'ds',
+      severity,
+      summary,
+      detail: 'Exemplo de aviso do portal.',
+      life: 3000
+    });
+  }
+  static {
+    this.ɵfac = function DsComponentesComponent_Factory(__ngFactoryType__) {
+      return new (__ngFactoryType__ || DsComponentesComponent)(_angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵdirectiveInject"](primeng_api__WEBPACK_IMPORTED_MODULE_2__.MessageService));
+    };
+  }
+  static {
+    this.ɵcmp = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵdefineComponent"]({
+      type: DsComponentesComponent,
+      selectors: [["app-ds-componentes"]],
+      features: [_angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵProvidersFeature"]([primeng_api__WEBPACK_IMPORTED_MODULE_2__.MessageService])],
+      decls: 307,
+      vars: 112,
+      consts: [[1, "ds"], [1, "ds-menu"], ["type", "button", 3, "ativo", "click", 4, "ngFor", "ngForOf"], [1, "ds-conteudo"], ["id", "ds-botao", 1, "ds-item"], [1, "ds-demo"], ["label", "Prim\u00E1rio"], ["label", "Contorno", 3, "outlined"], ["label", "Texto", 3, "text"], ["label", "Com \u00EDcone", "icon", "pi pi-plus"], ["label", "Desabilitado", 3, "disabled"], ["pButton", "", "pRipple", "", "type", "button", "label", "Diretiva pButton"], ["id", "ds-texto", 1, "ds-item"], ["pInputText", "", "placeholder", "Digite"], ["pInputText", "", "placeholder", "Desabilitado", 3, "disabled"], ["id", "ds-area", 1, "ds-item"], ["pTextarea", "", "rows", "4", "cols", "40", "placeholder", "Digite"], ["id", "ds-mascara", 1, "ds-item"], ["mask", "999.999.999-99", "placeholder", "000.000.000-00"], ["id", "ds-senha", 1, "ds-item"], ["placeholder", "Digite", 3, "toggleMask", "feedback"], ["id", "ds-autocomplete", 1, "ds-item"], ["placeholder", "Digite e selecione", 3, "ngModelChange", "completeMethod", "ngModel", "suggestions"], ["id", "ds-chips", 1, "ds-item"], [3, "ngModelChange", "ngModel"], ["id", "ds-data", 1, "ds-item"], ["dateFormat", "dd/mm/yy", "placeholder", "DD/MM/AAAA", 3, "ngModelChange", "ngModel", "showIcon"], ["id", "ds-lista", 1, "ds-item"], ["optionLabel", "nome", "placeholder", "Selecione", 3, "ngModelChange", "options", "filter", "showClear", "ngModel"], ["id", "ds-multi", 1, "ds-item"], ["optionLabel", "nome", "placeholder", "Selecione", 3, "ngModelChange", "options", "ngModel"], ["id", "ds-marcacao", 1, "ds-item"], ["inputId", "ds-chk", 3, "ngModelChange", "binary", "ngModel"], ["for", "ds-chk"], ["id", "ds-radio", 1, "ds-item"], ["name", "ds-r", "value", "a", "inputId", "ds-ra", 3, "ngModelChange", "ngModel"], ["for", "ds-ra"], ["name", "ds-r", "value", "b", "inputId", "ds-rb", 3, "ngModelChange", "ngModel"], ["for", "ds-rb"], ["id", "ds-chave", 1, "ds-item"], ["id", "ds-editor", 1, "ds-item"], ["id", "ds-tabela", 1, "ds-item"], [3, "value", "paginator", "rows"], ["pTemplate", "header"], ["pTemplate", "body"], ["id", "ds-etiqueta", 1, "ds-item"], ["value", "Publicado", "severity", "success"], ["value", "Em an\u00E1lise", "severity", "warn"], ["value", "Rejeitado", "severity", "danger"], ["id", "ds-avatar", 1, "ds-item"], ["label", "AR", "shape", "circle", "size", "large"], ["icon", "pi pi-user", "shape", "circle"], ["id", "ds-caminho", 1, "ds-item"], [3, "model", "home"], ["id", "ds-menu", 1, "ds-item"], [3, "model"], ["id", "ds-carrossel", 1, "ds-item"], [3, "value", "numVisible", "numScroll"], ["pTemplate", "item"], ["id", "ds-abas", 1, "ds-item"], ["header", "Dados"], ["header", "Recursos"], ["id", "ds-sanfona", 1, "ds-item"], ["header", "Informa\u00E7\u00F5es gerais"], ["header", "Condi\u00E7\u00F5es de uso"], ["id", "ds-janela", 1, "ds-item"], ["label", "Abrir janela", 3, "onClick"], ["header", "T\u00EDtulo da janela", 3, "visibleChange", "visible", "modal"], ["id", "ds-lateral", 1, "ds-item"], ["label", "Abrir painel", 3, "onClick"], ["position", "right", 3, "visibleChange", "visible"], ["id", "ds-toast", 1, "ds-item"], ["key", "ds", "position", "top-right"], ["label", "Sucesso", 3, "onClick"], ["label", "Informa\u00E7\u00E3o", "severity", "info", 3, "onClick"], ["label", "Aten\u00E7\u00E3o", "severity", "warn", 3, "onClick"], ["label", "Erro", "severity", "danger", 3, "onClick"], ["id", "ds-mensagem", 1, "ds-item"], [3, "value", "closable"], ["id", "ds-carregando", 1, "ds-item"], [1, "ds-esqueleto"], ["height", "1.5rem"], ["width", "70%"], ["id", "ds-dica", 1, "ds-item"], ["label", "Passe o mouse", "pTooltip", "Texto de ajuda", "tooltipPosition", "top", 3, "outlined"], ["id", "ds-p-trilha", 1, "ds-item"], [3, "items"], ["id", "ds-p-badges", 1, "ds-item"], [3, "tags"], ["id", "ds-p-tags", 1, "ds-item"], ["label", "Filtros", 3, "tagRemoved", "selectedTags"], ["id", "ds-p-busca", 1, "ds-item"], [3, "options"], ["id", "ds-p-botoes", 1, "ds-item"], ["id", "ds-p-input", 1, "ds-item"], ["label", "Nome", "placeholder", "Digite", 3, "control"], ["id", "ds-p-textarea", 1, "ds-item"], ["label", "Descri\u00E7\u00E3o", "placeholder", "Digite", 3, "control"], ["id", "ds-p-paginacao", 1, "ds-item"], [3, "pageChange", "length", "page", "pageSize"], ["id", "ds-p-estados", 1, "ds-item"], ["estado", "carregando"], ["estado", "vazio"], ["estado", "erro"], ["id", "ds-p-meta", 1, "ds-item"], ["tag", "CSV", "privacyText", "Amplo", 3, "publishedAt"], ["id", "ds-p-indicador", 1, "ds-item"], ["value", "24", "description", "Conjuntos de dados"], ["id", "ds-p-card", 1, "ds-item"], [3, "id", "title", "description"], ["id", "ds-p-card-dep", 1, "ds-item"], [3, "id", "title", "subtitle", "siglaOrganizacao", "likes", "views", "date", "recursos", "user", "classificacao"], ["id", "ds-p-card-fav", 1, "ds-item"], [3, "id", "title", "subtitle", "siglaOrganizacao", "likes", "views", "date", "recursos", "user", "classificacao", "like"], ["id", "ds-p-card-prod", 1, "ds-item"], [3, "id", "title", "subtitle", "siglaOrganizacao", "date"], ["id", "ds-p-card-orgao", 1, "ds-item"], ["id", "ds-p-card-perfil", 1, "ds-item"], ["title", "Gestor de Dados", "description", "Cuida dos conjuntos do seu \u00F3rg\u00E3o.", 3, "id", "selected"], ["id", "ds-p-card-noticia", 1, "ds-item"], ["title", "Novos conjuntos publicados", "content", "A base de sa\u00FAde foi atualizada.", "date", "18/12/2026", "user", "Mariana Azevedo", "viewed", "120"], ["id", "ds-p-card-recurso", 1, "ds-item"], ["titulo", "frota_2026.csv", "subtitulo", "Dados do exerc\u00EDcio atual.", "infoFormato", "CSV", "tipoTecnologiaNome", "Arquivo", 3, "tags", "classificacaoId", "usuarioTemAcesso"], ["id", "ds-p-card-solic", 1, "ds-item"], ["diasSolicitacao", "1", 3, "orgao", "tituloConjunto", "dataSolicitacao", "nomeGestorDado", "nome", "cargo", "statClassificacao", "idClassificacao", "justificativa", "status"], ["id", "ds-p-card-usuario", 1, "ds-item"], [3, "usuario"], ["id", "ds-p-card-det", 1, "ds-item"], ["titulo", "Gestor do dado", "subtitulo", "Mariana Azevedo", "descricaoCargo", "Analista", "email", "mariana.azevedo@exemplo.invalid"], ["id", "ds-p-sanfona", 1, "ds-item"], [3, "titles"], ["type", "button", 3, "click"], ["pSortableColumn", "titulo"], ["field", "titulo"], [3, "value"], [1, "ds-slide"]],
+      template: function DsComponentesComponent_Template(rf, ctx) {
+        if (rf & 1) {
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](0, "div", 0)(1, "nav", 1)(2, "strong");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](3, "PrimeNG");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtemplate"](4, DsComponentesComponent_button_4_Template, 2, 3, "button", 2);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](5, "strong");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](6, "Do portal");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtemplate"](7, DsComponentesComponent_button_7_Template, 2, 3, "button", 2);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](8, "div", 3)(9, "h1");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](10, "Componentes do portal");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](11, "section", 4)(12, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](13, "Bot\u00E3o");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](14, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](15, "p-button", 6)(16, "p-button", 7)(17, "p-button", 8)(18, "p-button", 9)(19, "p-button", 10)(20, "button", 11);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](21, "section", 12)(22, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](23, "Campo de texto");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](24, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](25, "input", 13)(26, "input", 14);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](27, "section", 15)(28, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](29, "\u00C1rea de texto");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](30, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](31, "textarea", 16);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](32, "section", 17)(33, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](34, "Campo com m\u00E1scara");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](35, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](36, "p-inputMask", 18);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](37, "section", 19)(38, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](39, "Senha");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](40, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](41, "p-password", 20);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](42, "section", 21)(43, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](44, "Autocompletar");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](45, "div", 5)(46, "p-autoComplete", 22);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayListener"]("ngModelChange", function DsComponentesComponent_Template_p_autoComplete_ngModelChange_46_listener($event) {
+            _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayBindingSet"](ctx.busca, $event) || (ctx.busca = $event);
+            return $event;
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵlistener"]("completeMethod", function DsComponentesComponent_Template_p_autoComplete_completeMethod_46_listener($event) {
+            return ctx.sugerir($event);
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](47, "section", 23)(48, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](49, "Tags digitadas");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](50, "div", 5)(51, "p-chips", 24);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayListener"]("ngModelChange", function DsComponentesComponent_Template_p_chips_ngModelChange_51_listener($event) {
+            _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayBindingSet"](ctx.tags, $event) || (ctx.tags = $event);
+            return $event;
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](52, "section", 25)(53, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](54, "Data");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](55, "div", 5)(56, "p-calendar", 26);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayListener"]("ngModelChange", function DsComponentesComponent_Template_p_calendar_ngModelChange_56_listener($event) {
+            _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayBindingSet"](ctx.data, $event) || (ctx.data = $event);
+            return $event;
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](57, "section", 27)(58, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](59, "Lista suspensa");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](60, "div", 5)(61, "p-dropdown", 28);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayListener"]("ngModelChange", function DsComponentesComponent_Template_p_dropdown_ngModelChange_61_listener($event) {
+            _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayBindingSet"](ctx.escolha, $event) || (ctx.escolha = $event);
+            return $event;
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](62, "section", 29)(63, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](64, "Sele\u00E7\u00E3o m\u00FAltipla");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](65, "div", 5)(66, "p-multiSelect", 30);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayListener"]("ngModelChange", function DsComponentesComponent_Template_p_multiSelect_ngModelChange_66_listener($event) {
+            _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayBindingSet"](ctx.escolhas, $event) || (ctx.escolhas = $event);
+            return $event;
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](67, "section", 31)(68, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](69, "Caixa de marca\u00E7\u00E3o");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](70, "div", 5)(71, "p-checkbox", 32);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayListener"]("ngModelChange", function DsComponentesComponent_Template_p_checkbox_ngModelChange_71_listener($event) {
+            _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayBindingSet"](ctx.marcado, $event) || (ctx.marcado = $event);
+            return $event;
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](72, "label", 33);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](73, "Aceito os termos");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](74, "section", 34)(75, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](76, "Escolha \u00FAnica");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](77, "div", 5)(78, "p-radioButton", 35);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayListener"]("ngModelChange", function DsComponentesComponent_Template_p_radioButton_ngModelChange_78_listener($event) {
+            _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayBindingSet"](ctx.radio, $event) || (ctx.radio = $event);
+            return $event;
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](79, "label", 36);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](80, "Op\u00E7\u00E3o A");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](81, "p-radioButton", 37);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayListener"]("ngModelChange", function DsComponentesComponent_Template_p_radioButton_ngModelChange_81_listener($event) {
+            _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayBindingSet"](ctx.radio, $event) || (ctx.radio = $event);
+            return $event;
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](82, "label", 38);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](83, "Op\u00E7\u00E3o B");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](84, "section", 39)(85, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](86, "Chave liga/desliga");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](87, "div", 5)(88, "p-inputSwitch", 24);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayListener"]("ngModelChange", function DsComponentesComponent_Template_p_inputSwitch_ngModelChange_88_listener($event) {
+            _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayBindingSet"](ctx.ligado, $event) || (ctx.ligado = $event);
+            return $event;
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](89, "section", 40)(90, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](91, "Editor de texto");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](92, "div", 5)(93, "p-editor", 24);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayListener"]("ngModelChange", function DsComponentesComponent_Template_p_editor_ngModelChange_93_listener($event) {
+            _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayBindingSet"](ctx.conteudo, $event) || (ctx.conteudo = $event);
+            return $event;
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](94, "section", 41)(95, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](96, "Tabela");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](97, "div", 5)(98, "p-table", 42);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtemplate"](99, DsComponentesComponent_ng_template_99_Template, 8, 0, "ng-template", 43)(100, DsComponentesComponent_ng_template_100_Template, 7, 3, "ng-template", 44);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](101, "section", 45)(102, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](103, "Etiqueta");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](104, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](105, "p-tag", 46)(106, "p-tag", 47)(107, "p-tag", 48);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](108, "section", 49)(109, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](110, "Avatar");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](111, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](112, "p-avatar", 50)(113, "p-avatar", 51);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](114, "section", 52)(115, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](116, "Trilha (PrimeNG)");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](117, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](118, "p-breadcrumb", 53);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](119, "section", 54)(120, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](121, "Menu em pain\u00E9is");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](122, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](123, "p-panelMenu", 55);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](124, "section", 56)(125, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](126, "Carrossel");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](127, "div", 5)(128, "p-carousel", 57);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtemplate"](129, DsComponentesComponent_ng_template_129_Template, 2, 1, "ng-template", 58);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](130, "section", 59)(131, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](132, "Abas");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](133, "div", 5)(134, "p-tabView")(135, "p-tabPanel", 60);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](136, "Conte\u00FAdo da primeira aba.");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](137, "p-tabPanel", 61);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](138, "Conte\u00FAdo da segunda aba.");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](139, "section", 62)(140, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](141, "Painel recolh\u00EDvel");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](142, "div", 5)(143, "p-accordion")(144, "p-accordionTab", 63);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](145, "Conte\u00FAdo do primeiro painel.");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](146, "p-accordionTab", 64);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](147, "Conte\u00FAdo do segundo painel.");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](148, "section", 65)(149, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](150, "Janela");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](151, "div", 5)(152, "p-button", 66);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵlistener"]("onClick", function DsComponentesComponent_Template_p_button_onClick_152_listener() {
+            return ctx.janela = true;
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](153, "p-dialog", 67);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayListener"]("visibleChange", function DsComponentesComponent_Template_p_dialog_visibleChange_153_listener($event) {
+            _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayBindingSet"](ctx.janela, $event) || (ctx.janela = $event);
+            return $event;
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](154, "Conte\u00FAdo da janela.");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](155, "section", 68)(156, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](157, "Painel lateral");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](158, "div", 5)(159, "p-button", 69);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵlistener"]("onClick", function DsComponentesComponent_Template_p_button_onClick_159_listener() {
+            return ctx.lateral = true;
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](160, "p-sidebar", 70);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayListener"]("visibleChange", function DsComponentesComponent_Template_p_sidebar_visibleChange_160_listener($event) {
+            _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayBindingSet"](ctx.lateral, $event) || (ctx.lateral = $event);
+            return $event;
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](161, "Conte\u00FAdo do painel.");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](162, "section", 71)(163, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](164, "Toast");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](165, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](166, "p-toast", 72);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](167, "p-button", 73);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵlistener"]("onClick", function DsComponentesComponent_Template_p_button_onClick_167_listener() {
+            return ctx.avisar("success", "Sucesso");
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](168, "p-button", 74);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵlistener"]("onClick", function DsComponentesComponent_Template_p_button_onClick_168_listener() {
+            return ctx.avisar("info", "Informa\u00E7\u00E3o");
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](169, "p-button", 75);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵlistener"]("onClick", function DsComponentesComponent_Template_p_button_onClick_169_listener() {
+            return ctx.avisar("warn", "Aten\u00E7\u00E3o");
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](170, "p-button", 76);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵlistener"]("onClick", function DsComponentesComponent_Template_p_button_onClick_170_listener() {
+            return ctx.avisar("error", "Erro");
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](171, "section", 77)(172, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](173, "Mensagem na p\u00E1gina");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](174, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](175, "p-messages", 78);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](176, "section", 79)(177, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](178, "Carregamento");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](179, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](180, "p-progressSpinner");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](181, "div", 80);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](182, "p-skeleton", 81)(183, "p-skeleton", 82);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](184, "section", 83)(185, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](186, "Dica (tooltip)");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](187, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](188, "p-button", 84);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](189, "section", 85)(190, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](191, "Trilha do portal");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](192, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](193, "app-breadcrumbs", 86);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](194, "section", 87)(195, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](196, "Selos");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](197, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](198, "app-badges", 88);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](199, "section", 89)(200, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](201, "Tags selecionadas");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](202, "div", 5)(203, "app-selected-tags", 90);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵlistener"]("tagRemoved", function DsComponentesComponent_Template_app_selected_tags_tagRemoved_203_listener($event) {
+            return ctx.removerTag($event);
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](204, "section", 91)(205, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](206, "Lista com busca");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](207, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](208, "app-search-select", 92);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](209, "section", 93)(210, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](211, "Bot\u00E3o de op\u00E7\u00F5es");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](212, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](213, "app-options-button", 92);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](214, "section", 94)(215, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](216, "Campo do portal");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](217, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](218, "app-input-text", 95);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](219, "section", 96)(220, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](221, "\u00C1rea de texto do portal");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](222, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](223, "app-input-textarea", 97);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](224, "section", 98)(225, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](226, "Pagina\u00E7\u00E3o");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](227, "div", 5)(228, "app-pagination", 99);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵlistener"]("pageChange", function DsComponentesComponent_Template_app_pagination_pageChange_228_listener($event) {
+            return ctx.pagina = $event.page;
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](229, "section", 100)(230, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](231, "Estados de lista");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](232, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](233, "app-estado-lista", 101)(234, "app-estado-lista", 102)(235, "app-estado-lista", 103);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](236, "section", 104)(237, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](238, "Dados do recurso");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](239, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](240, "app-recurso-meta", 105);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](241, "section", 106)(242, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](243, "Indicador");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](244, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](245, "app-indicators", 107);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](246, "section", 108)(247, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](248, "Card");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](249, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](250, "app-card", 109);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](251, "section", 110)(252, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](253, "Card de conjunto");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](254, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](255, "app-card-departamento", 111);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](256, "section", 112)(257, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](258, "Card de favorito");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](259, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](260, "app-card-favoritos", 113);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](261, "section", 114)(262, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](263, "Card de produto");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](264, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](265, "app-card-produto", 115);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](266, "section", 116)(267, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](268, "Card de \u00F3rg\u00E3o");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](269, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](270, "app-card-orgao", 109);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](271, "section", 117)(272, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](273, "Card de perfil");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](274, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](275, "app-card-perfil", 118);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](276, "section", 119)(277, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](278, "Card de not\u00EDcia");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](279, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](280, "app-card-noticia", 120);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](281, "section", 121)(282, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](283, "Card de recurso");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](284, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](285, "app-card-recurso", 122);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](286, "section", 123)(287, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](288, "Card de solicita\u00E7\u00E3o");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](289, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](290, "app-card-solicitacao", 124);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](291, "section", 125)(292, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](293, "Card de usu\u00E1rio");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](294, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](295, "app-card-usuario", 126);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](296, "section", 127)(297, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](298, "Card de detalhe do usu\u00E1rio");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](299, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelement"](300, "app-card-detalhe-usuario", 128);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](301, "section", 129)(302, "h2");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtext"](303, "Painel recolh\u00EDvel do portal");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementStart"](304, "div", 5)(305, "app-accordion", 130);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtemplate"](306, DsComponentesComponent_ng_template_306_Template, 1, 0, "ng-template");
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵelementEnd"]()()()()();
+        }
+        if (rf & 2) {
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](4);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("ngForOf", ctx.menuPrimeng);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](3);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("ngForOf", ctx.menuPortal);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](9);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("outlined", true);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("text", true);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](2);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("disabled", true);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](7);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("disabled", true);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](15);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("toggleMask", true)("feedback", false);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayProperty"]("ngModel", ctx.busca);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("suggestions", ctx.sugestoes);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayProperty"]("ngModel", ctx.tags);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayProperty"]("ngModel", ctx.data);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("showIcon", true);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("options", ctx.opcoes)("filter", true)("showClear", true);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayProperty"]("ngModel", ctx.escolha);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("options", ctx.opcoes);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayProperty"]("ngModel", ctx.escolhas);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("binary", true);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayProperty"]("ngModel", ctx.marcado);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](7);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayProperty"]("ngModel", ctx.radio);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](3);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayProperty"]("ngModel", ctx.radio);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](7);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayProperty"]("ngModel", ctx.ligado);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵstyleMap"](_angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵpureFunction0"](106, _c0));
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayProperty"]("ngModel", ctx.conteudo);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("value", ctx.linhas)("paginator", true)("rows", 4);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](20);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("model", ctx.trilha)("home", ctx.inicio);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("model", ctx.menu);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("value", ctx.linhas.slice(0, 6))("numVisible", 3)("numScroll", 1);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](25);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵstyleMap"](_angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵpureFunction0"](107, _c1));
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayProperty"]("visible", ctx.janela);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("modal", true);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](7);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵtwoWayProperty"]("visible", ctx.lateral);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](15);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("value", ctx.mensagens)("closable", false);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵstyleMap"](_angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵpureFunction0"](108, _c2));
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](8);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("outlined", true);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("items", ctx.migalhas);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("tags", _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵpureFunction0"](109, _c3));
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("selectedTags", ctx.selecionadas);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("options", ctx.opcoesBusca);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("options", ctx.opcoesBusca);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("control", ctx.campo);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("control", ctx.campo);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("length", 80)("page", ctx.pagina)("pageSize", 10);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](12);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("publishedAt", ctx.data);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](10);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("id", 1)("title", ctx.item.titulo)("description", ctx.item.infoDescricao);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("id", ctx.item.id)("title", ctx.item.titulo)("subtitle", ctx.item.nomeOrgao)("siglaOrganizacao", ctx.item.siglaOrganizacao)("likes", ctx.item.curtidas)("views", ctx.item.visualizacoes)("date", ctx.item.dataAtualizacao)("recursos", ctx.item.recursos)("user", ctx.item.nomeGestorDado)("classificacao", ctx.item.classificacaoId);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("id", ctx.item.id)("title", ctx.item.titulo)("subtitle", ctx.item.nomeOrgao)("siglaOrganizacao", ctx.item.siglaOrganizacao)("likes", ctx.item.curtidas)("views", ctx.item.visualizacoes)("date", ctx.item.dataAtualizacao)("recursos", ctx.item.recursos)("user", ctx.item.nomeGestorDado)("classificacao", ctx.item.classificacaoId)("like", true);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("id", 1)("title", ctx.produto.nome)("subtitle", ctx.produto.infoDescricao)("siglaOrganizacao", ctx.produto.sigla)("date", ctx.produto.dataAtualizacaoProduto);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("id", 1)("title", ctx.item.siglaOrganizacao)("description", ctx.item.nomeOrgao);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("id", 1)("selected", true);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](10);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("tags", _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵpureFunction0"](110, _c4))("classificacaoId", 1)("usuarioTemAcesso", true);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("orgao", ctx.solicitacao.siglaOrganizacao)("tituloConjunto", ctx.solicitacao.titulo)("dataSolicitacao", ctx.solicitacao.dataSolicitacao)("nomeGestorDado", ctx.solicitacao.nomeGestorDado)("nome", ctx.solicitacao.nomeUsuario)("cargo", ctx.solicitacao.cargoUsuario)("statClassificacao", ctx.solicitacao.statClassificacao)("idClassificacao", 2)("justificativa", ctx.solicitacao.justificativa)("status", ctx.solicitacao.status);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("usuario", ctx.usuario);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵadvance"](10);
+          _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵproperty"]("titles", _angular_core__WEBPACK_IMPORTED_MODULE_35__["ɵɵpureFunction0"](111, _c5));
+        }
+      },
+      dependencies: [_angular_common__WEBPACK_IMPORTED_MODULE_0__.CommonModule, _angular_common__WEBPACK_IMPORTED_MODULE_0__.NgForOf, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.FormsModule, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgModel, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.ReactiveFormsModule, src_app_shared_shared_module__WEBPACK_IMPORTED_MODULE_33__.SharedModule, _shared_components_estado_lista_estado_lista_component__WEBPACK_IMPORTED_MODULE_36__.EstadoListaComponent, _shared_components_card_card_component__WEBPACK_IMPORTED_MODULE_37__.CardComponent, _shared_components_card_perfil_card_perfil_component__WEBPACK_IMPORTED_MODULE_38__.CardPerfilComponent, _shared_components_input_textarea_input_textarea_component__WEBPACK_IMPORTED_MODULE_39__.InputTextareaComponent, _shared_components_card_departamento_card_departamento_component__WEBPACK_IMPORTED_MODULE_40__.CardDepartamentoComponent, _shared_components_card_produto_card_produto_component__WEBPACK_IMPORTED_MODULE_41__.CardProdutoComponent, _shared_components_card_orgao_card_orgao_component__WEBPACK_IMPORTED_MODULE_42__.CardOrgaoComponent, _shared_components_options_button_options_button_component__WEBPACK_IMPORTED_MODULE_43__.OptionsButtonComponent, _shared_components_input_text_input_text_component__WEBPACK_IMPORTED_MODULE_44__.InputTextComponent, _shared_components_card_noticia_card_noticia_component__WEBPACK_IMPORTED_MODULE_45__.CardNoticiaComponent, _shared_components_selected_tags_selected_tags_component__WEBPACK_IMPORTED_MODULE_46__.SelectedTagsComponent, _shared_components_search_select_search_select_component__WEBPACK_IMPORTED_MODULE_47__.SearchSelectComponent, _shared_components_card_detalhe_usuario_card_detalhe_usuario_component__WEBPACK_IMPORTED_MODULE_48__.CardDetalheUsuarioComponent, _shared_components_card_recurso_card_recurso_component__WEBPACK_IMPORTED_MODULE_49__.CardRecursoComponent, _shared_components_breadcrumbs_breadcrumbs_component__WEBPACK_IMPORTED_MODULE_50__.BreadcrumbsComponent, _shared_components_accordion_accordion_component__WEBPACK_IMPORTED_MODULE_51__.AccordionComponent, _shared_components_badges_badges_component__WEBPACK_IMPORTED_MODULE_52__.BadgesComponent, _shared_components_recurso_meta_recurso_meta_component__WEBPACK_IMPORTED_MODULE_53__.RecursoMetaComponent, _shared_components_card_usuario_card_usuario_component__WEBPACK_IMPORTED_MODULE_54__.CardUsuarioComponent, _shared_components_card_solicitacao_card_solicitacao_component__WEBPACK_IMPORTED_MODULE_55__.CardSolicitacaoComponent, _shared_components_indicators_indicators_component__WEBPACK_IMPORTED_MODULE_56__.IndicatorsComponent, _shared_components_pagination_pagination_component__WEBPACK_IMPORTED_MODULE_57__.PaginationComponent, _shared_components_card_favoritos_card_favoritos_component__WEBPACK_IMPORTED_MODULE_58__.CardFavoritosComponent, primeng_accordion__WEBPACK_IMPORTED_MODULE_3__.AccordionModule, primeng_accordion__WEBPACK_IMPORTED_MODULE_3__.Accordion, primeng_accordion__WEBPACK_IMPORTED_MODULE_3__.AccordionTab, primeng_api__WEBPACK_IMPORTED_MODULE_2__.PrimeTemplate, primeng_autocomplete__WEBPACK_IMPORTED_MODULE_4__.AutoCompleteModule, primeng_autocomplete__WEBPACK_IMPORTED_MODULE_4__.AutoComplete, primeng_avatar__WEBPACK_IMPORTED_MODULE_5__.AvatarModule, primeng_avatar__WEBPACK_IMPORTED_MODULE_5__.Avatar, primeng_breadcrumb__WEBPACK_IMPORTED_MODULE_6__.BreadcrumbModule, primeng_breadcrumb__WEBPACK_IMPORTED_MODULE_6__.Breadcrumb, primeng_button__WEBPACK_IMPORTED_MODULE_7__.ButtonModule, primeng_button__WEBPACK_IMPORTED_MODULE_7__.ButtonDirective, primeng_button__WEBPACK_IMPORTED_MODULE_7__.Button, primeng_calendar__WEBPACK_IMPORTED_MODULE_8__.CalendarModule, primeng_calendar__WEBPACK_IMPORTED_MODULE_8__.Calendar, primeng_carousel__WEBPACK_IMPORTED_MODULE_9__.CarouselModule, primeng_carousel__WEBPACK_IMPORTED_MODULE_9__.Carousel, primeng_checkbox__WEBPACK_IMPORTED_MODULE_10__.CheckboxModule, primeng_checkbox__WEBPACK_IMPORTED_MODULE_10__.Checkbox, primeng_chips__WEBPACK_IMPORTED_MODULE_11__.ChipsModule, primeng_chips__WEBPACK_IMPORTED_MODULE_11__.Chips, primeng_dialog__WEBPACK_IMPORTED_MODULE_12__.DialogModule, primeng_dialog__WEBPACK_IMPORTED_MODULE_12__.Dialog, primeng_dropdown__WEBPACK_IMPORTED_MODULE_13__.DropdownModule, primeng_dropdown__WEBPACK_IMPORTED_MODULE_13__.Dropdown, primeng_editor__WEBPACK_IMPORTED_MODULE_14__.EditorModule, primeng_editor__WEBPACK_IMPORTED_MODULE_14__.Editor, primeng_inputmask__WEBPACK_IMPORTED_MODULE_15__.InputMaskModule, primeng_inputmask__WEBPACK_IMPORTED_MODULE_15__.InputMask, primeng_inputswitch__WEBPACK_IMPORTED_MODULE_16__.InputSwitchModule, primeng_inputswitch__WEBPACK_IMPORTED_MODULE_16__.InputSwitch, primeng_inputtext__WEBPACK_IMPORTED_MODULE_17__.InputTextModule, primeng_inputtext__WEBPACK_IMPORTED_MODULE_17__.InputText, primeng_messages__WEBPACK_IMPORTED_MODULE_18__.MessagesModule, primeng_messages__WEBPACK_IMPORTED_MODULE_18__.Messages, primeng_multiselect__WEBPACK_IMPORTED_MODULE_19__.MultiSelectModule, primeng_multiselect__WEBPACK_IMPORTED_MODULE_19__.MultiSelect, primeng_panelmenu__WEBPACK_IMPORTED_MODULE_20__.PanelMenuModule, primeng_panelmenu__WEBPACK_IMPORTED_MODULE_20__.PanelMenu, primeng_password__WEBPACK_IMPORTED_MODULE_21__.PasswordModule, primeng_password__WEBPACK_IMPORTED_MODULE_21__.Password, primeng_progressspinner__WEBPACK_IMPORTED_MODULE_22__.ProgressSpinnerModule, primeng_progressspinner__WEBPACK_IMPORTED_MODULE_22__.ProgressSpinner, primeng_radiobutton__WEBPACK_IMPORTED_MODULE_23__.RadioButtonModule, primeng_radiobutton__WEBPACK_IMPORTED_MODULE_23__.RadioButton, primeng_ripple__WEBPACK_IMPORTED_MODULE_24__.RippleModule, primeng_ripple__WEBPACK_IMPORTED_MODULE_24__.Ripple, primeng_sidebar__WEBPACK_IMPORTED_MODULE_25__.SidebarModule, primeng_sidebar__WEBPACK_IMPORTED_MODULE_25__.Sidebar, primeng_skeleton__WEBPACK_IMPORTED_MODULE_26__.SkeletonModule, primeng_skeleton__WEBPACK_IMPORTED_MODULE_26__.Skeleton, primeng_table__WEBPACK_IMPORTED_MODULE_27__.TableModule, primeng_table__WEBPACK_IMPORTED_MODULE_27__.Table, primeng_table__WEBPACK_IMPORTED_MODULE_27__.SortableColumn, primeng_table__WEBPACK_IMPORTED_MODULE_27__.SortIcon, primeng_tabview__WEBPACK_IMPORTED_MODULE_28__.TabViewModule, primeng_tabview__WEBPACK_IMPORTED_MODULE_28__.TabView, primeng_tabview__WEBPACK_IMPORTED_MODULE_28__.TabPanel, primeng_tag__WEBPACK_IMPORTED_MODULE_29__.TagModule, primeng_tag__WEBPACK_IMPORTED_MODULE_29__.Tag, primeng_textarea__WEBPACK_IMPORTED_MODULE_30__.TextareaModule, primeng_textarea__WEBPACK_IMPORTED_MODULE_30__.Textarea, primeng_toast__WEBPACK_IMPORTED_MODULE_31__.ToastModule, primeng_toast__WEBPACK_IMPORTED_MODULE_31__.Toast, primeng_tooltip__WEBPACK_IMPORTED_MODULE_32__.TooltipModule, primeng_tooltip__WEBPACK_IMPORTED_MODULE_32__.Tooltip],
+      styles: [".ds[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: flex-start;\n  gap: 24px;\n  padding: 24px;\n}\n\n.ds-menu[_ngcontent-%COMP%] {\n  position: sticky;\n  top: 90px;\n  flex: 0 0 230px;\n  max-height: calc(100vh - 110px);\n  overflow-y: auto;\n  display: flex;\n  flex-direction: column;\n  gap: 2px;\n}\n\n.ds-menu[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%] {\n  padding: 12px 10px 4px;\n}\n\n.ds-menu[_ngcontent-%COMP%]   button[_ngcontent-%COMP%] {\n  border: 0;\n  background: none;\n  text-align: left;\n  padding: 6px 10px;\n  border-radius: 6px;\n  cursor: pointer;\n  font: inherit;\n}\n\n.ds-menu[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]:hover, .ds-menu[_ngcontent-%COMP%]   button.ativo[_ngcontent-%COMP%] {\n  background: #d1fae5;\n}\n\n.ds-conteudo[_ngcontent-%COMP%] {\n  flex: 1;\n  min-width: 0;\n  display: flex;\n  flex-direction: column;\n  gap: 16px;\n}\n\n.ds-item[_ngcontent-%COMP%] {\n  scroll-margin-top: 90px;\n  background: #fff;\n  border: 1px solid #e2e8f0;\n  border-radius: 12px;\n  padding: 20px;\n}\n\n.ds-item[_ngcontent-%COMP%]   h2[_ngcontent-%COMP%] {\n  margin: 0 0 14px;\n  font-size: 16px;\n}\n\n.ds-demo[_ngcontent-%COMP%] {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  gap: 12px;\n}\n\n.ds-demo[_ngcontent-%COMP%]    > p-table[_ngcontent-%COMP%], .ds-demo[_ngcontent-%COMP%]    > p-carousel[_ngcontent-%COMP%], .ds-demo[_ngcontent-%COMP%]    > p-tabView[_ngcontent-%COMP%], .ds-demo[_ngcontent-%COMP%]    > p-accordion[_ngcontent-%COMP%], .ds-demo[_ngcontent-%COMP%]    > p-editor[_ngcontent-%COMP%], .ds-demo[_ngcontent-%COMP%]    > p-messages[_ngcontent-%COMP%], .ds-demo[_ngcontent-%COMP%]    > app-accordion[_ngcontent-%COMP%], .ds-demo[_ngcontent-%COMP%]    > app-estado-lista[_ngcontent-%COMP%] {\n  width: 100%;\n}\n\n.ds-slide[_ngcontent-%COMP%] {\n  margin: 8px;\n  padding: 24px 12px;\n  border: 1px solid #e2e8f0;\n  border-radius: 8px;\n  text-align: center;\n}\n\n.ds-esqueleto[_ngcontent-%COMP%] {\n  width: 260px;\n  display: flex;\n  flex-direction: column;\n  gap: 8px;\n}"]
+    });
+  }
+}
+
+/***/ },
+
 /***/ 48351
 /*!*******************************************************************************************!*\
   !*** ./src/app/modules/core/services/conjunto-dados/conjunto-dados-publicacao.service.ts ***!
@@ -8871,9 +9934,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _components_inserir_conj_dados_dados_recursos_dados_recursos_component__WEBPACK_IMPORTED_MODULE_28__ = __webpack_require__(/*! ./components/inserir-conj-dados/dados-recursos/dados-recursos.component */ 84053);
 /* harmony import */ var _components_configuracao_formulario_acesso_configuracao_formulario_acesso_component__WEBPACK_IMPORTED_MODULE_29__ = __webpack_require__(/*! ./components/configuracao-formulario-acesso/configuracao-formulario-acesso.component */ 94091);
 /* harmony import */ var _components_inserir_conj_dados_imagem_capa_imagem_capa_module__WEBPACK_IMPORTED_MODULE_30__ = __webpack_require__(/*! ./components/inserir-conj-dados/imagem-capa/imagem-capa.module */ 79362);
-/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_31__ = __webpack_require__(/*! @angular/core */ 17705);
-/* harmony import */ var _solicitacoes_components_solicitacoes_solicitacoes_component__WEBPACK_IMPORTED_MODULE_32__ = __webpack_require__(/*! ../solicitacoes/components/solicitacoes/solicitacoes.component */ 15519);
-/* harmony import */ var _alterar_perfil_components_alterar_perfil_alterar_perfil_component__WEBPACK_IMPORTED_MODULE_33__ = __webpack_require__(/*! ../alterar-perfil/components/alterar-perfil/alterar-perfil.component */ 5259);
+/* harmony import */ var _local_ds_ds_componentes_component__WEBPACK_IMPORTED_MODULE_31__ = __webpack_require__(/*! ../../local/ds/ds-componentes.component */ 43250);
+/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_32__ = __webpack_require__(/*! @angular/core */ 17705);
+/* harmony import */ var _solicitacoes_components_solicitacoes_solicitacoes_component__WEBPACK_IMPORTED_MODULE_33__ = __webpack_require__(/*! ../solicitacoes/components/solicitacoes/solicitacoes.component */ 15519);
+/* harmony import */ var _alterar_perfil_components_alterar_perfil_alterar_perfil_component__WEBPACK_IMPORTED_MODULE_34__ = __webpack_require__(/*! ../alterar-perfil/components/alterar-perfil/alterar-perfil.component */ 5259);
 
 
 
@@ -8914,12 +9978,16 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
+
 const routes = [{
   path: '',
   component: _conjunto_de_dados_component__WEBPACK_IMPORTED_MODULE_21__.ConjuntoDeDadosComponent
 }, {
   path: 'inserir',
   component: _components_inserir_conj_dados_inserir_conj_dados_component__WEBPACK_IMPORTED_MODULE_24__.InserirConjDadosComponent
+}, {
+  path: 'ds',
+  component: _local_ds_ds_componentes_component__WEBPACK_IMPORTED_MODULE_31__.DsComponentesComponent
 },
 // Versões para teste de usabilidade (A e B); "inserir" continua como é hoje.
 {
@@ -8935,24 +10003,24 @@ class ConjuntoDadosModule {
     };
   }
   static {
-    this.ɵmod = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_31__["ɵɵdefineNgModule"]({
+    this.ɵmod = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_32__["ɵɵdefineNgModule"]({
       type: ConjuntoDadosModule
     });
   }
   static {
-    this.ɵinj = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_31__["ɵɵdefineInjector"]({
+    this.ɵinj = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_32__["ɵɵdefineInjector"]({
       imports: [_angular_common__WEBPACK_IMPORTED_MODULE_0__.CommonModule, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.FormsModule, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.ReactiveFormsModule, _angular_router__WEBPACK_IMPORTED_MODULE_2__.RouterModule.forChild(routes), src_app_shared_shared_module__WEBPACK_IMPORTED_MODULE_3__.SharedModule, _solicitacoes_solicitacoes_shared_module__WEBPACK_IMPORTED_MODULE_4__.SolicitacoesSharedModule, _alterar_perfil_alterar_perfil_shared_module__WEBPACK_IMPORTED_MODULE_5__.AlterarPerfilSharedModule, _components_inserir_conj_dados_imagem_capa_imagem_capa_module__WEBPACK_IMPORTED_MODULE_30__.ImagemCapaModule, PRIMENG_MODULES]
     });
   }
 }
 (function () {
-  (typeof ngJitMode === "undefined" || ngJitMode) && _angular_core__WEBPACK_IMPORTED_MODULE_31__["ɵɵsetNgModuleScope"](ConjuntoDadosModule, {
+  (typeof ngJitMode === "undefined" || ngJitMode) && _angular_core__WEBPACK_IMPORTED_MODULE_32__["ɵɵsetNgModuleScope"](ConjuntoDadosModule, {
     declarations: [_conjunto_de_dados_component__WEBPACK_IMPORTED_MODULE_21__.ConjuntoDeDadosComponent, _components_listar_conj_dados_listar_conj_dados_component__WEBPACK_IMPORTED_MODULE_22__.ListarConjDadosComponent, _components_card_user_card_user_component__WEBPACK_IMPORTED_MODULE_23__.CardUserComponent, _components_inserir_conj_dados_inserir_conj_dados_component__WEBPACK_IMPORTED_MODULE_24__.InserirConjDadosComponent, _components_inserir_conj_dados_form_inserir_form_inserir_component__WEBPACK_IMPORTED_MODULE_25__.FormInserirComponent, _components_inserir_conj_dados_info_right_info_right_component__WEBPACK_IMPORTED_MODULE_26__.InfoRightComponent, _components_listar_conj_dados_confirmar_exclusao_confirmar_exclusao_component__WEBPACK_IMPORTED_MODULE_27__.ConfirmarExclusaoComponent, _components_inserir_conj_dados_dados_recursos_dados_recursos_component__WEBPACK_IMPORTED_MODULE_28__.DadosRecursosComponent, _components_configuracao_formulario_acesso_configuracao_formulario_acesso_component__WEBPACK_IMPORTED_MODULE_29__.ConfiguracaoFormularioAcessoComponent],
     imports: [_angular_common__WEBPACK_IMPORTED_MODULE_0__.CommonModule, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.FormsModule, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.ReactiveFormsModule, _angular_router__WEBPACK_IMPORTED_MODULE_2__.RouterModule, src_app_shared_shared_module__WEBPACK_IMPORTED_MODULE_3__.SharedModule, _solicitacoes_solicitacoes_shared_module__WEBPACK_IMPORTED_MODULE_4__.SolicitacoesSharedModule, _alterar_perfil_alterar_perfil_shared_module__WEBPACK_IMPORTED_MODULE_5__.AlterarPerfilSharedModule, _components_inserir_conj_dados_imagem_capa_imagem_capa_module__WEBPACK_IMPORTED_MODULE_30__.ImagemCapaModule, primeng_inputtext__WEBPACK_IMPORTED_MODULE_6__.InputTextModule, primeng_textarea__WEBPACK_IMPORTED_MODULE_14__.TextareaModule, primeng_dropdown__WEBPACK_IMPORTED_MODULE_7__.DropdownModule, primeng_checkbox__WEBPACK_IMPORTED_MODULE_8__.CheckboxModule, primeng_radiobutton__WEBPACK_IMPORTED_MODULE_9__.RadioButtonModule, primeng_editor__WEBPACK_IMPORTED_MODULE_10__.EditorModule, primeng_toast__WEBPACK_IMPORTED_MODULE_18__.ToastModule, primeng_skeleton__WEBPACK_IMPORTED_MODULE_19__.SkeletonModule, primeng_accordion__WEBPACK_IMPORTED_MODULE_13__.AccordionModule, primeng_inputswitch__WEBPACK_IMPORTED_MODULE_11__.InputSwitchModule, primeng_chips__WEBPACK_IMPORTED_MODULE_12__.ChipsModule, primeng_tooltip__WEBPACK_IMPORTED_MODULE_15__.TooltipModule, primeng_dialog__WEBPACK_IMPORTED_MODULE_16__.DialogModule, primeng_button__WEBPACK_IMPORTED_MODULE_17__.ButtonModule, primeng_tabview__WEBPACK_IMPORTED_MODULE_20__.TabViewModule]
   });
 })();
-_angular_core__WEBPACK_IMPORTED_MODULE_31__["ɵɵsetComponentScope"](_conjunto_de_dados_component__WEBPACK_IMPORTED_MODULE_21__.ConjuntoDeDadosComponent, function () {
-  return [_angular_common__WEBPACK_IMPORTED_MODULE_0__.NgForOf, _angular_common__WEBPACK_IMPORTED_MODULE_0__.NgIf, _angular_forms__WEBPACK_IMPORTED_MODULE_1__["ɵNgNoValidate"], _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgSelectOption, _angular_forms__WEBPACK_IMPORTED_MODULE_1__["ɵNgSelectMultipleOption"], _angular_forms__WEBPACK_IMPORTED_MODULE_1__.DefaultValueAccessor, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.SelectControlValueAccessor, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgControlStatusGroup, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.MaxLengthValidator, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.FormGroupDirective, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.FormControlName, _solicitacoes_components_solicitacoes_solicitacoes_component__WEBPACK_IMPORTED_MODULE_32__.SolicitacoesComponent, _alterar_perfil_components_alterar_perfil_alterar_perfil_component__WEBPACK_IMPORTED_MODULE_33__.AlterarPerfilComponent, primeng_dropdown__WEBPACK_IMPORTED_MODULE_7__.Dropdown, _components_listar_conj_dados_listar_conj_dados_component__WEBPACK_IMPORTED_MODULE_22__.ListarConjDadosComponent, _components_card_user_card_user_component__WEBPACK_IMPORTED_MODULE_23__.CardUserComponent];
+_angular_core__WEBPACK_IMPORTED_MODULE_32__["ɵɵsetComponentScope"](_conjunto_de_dados_component__WEBPACK_IMPORTED_MODULE_21__.ConjuntoDeDadosComponent, function () {
+  return [_angular_common__WEBPACK_IMPORTED_MODULE_0__.NgForOf, _angular_common__WEBPACK_IMPORTED_MODULE_0__.NgIf, _angular_forms__WEBPACK_IMPORTED_MODULE_1__["ɵNgNoValidate"], _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgSelectOption, _angular_forms__WEBPACK_IMPORTED_MODULE_1__["ɵNgSelectMultipleOption"], _angular_forms__WEBPACK_IMPORTED_MODULE_1__.DefaultValueAccessor, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.SelectControlValueAccessor, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgControlStatusGroup, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.MaxLengthValidator, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.FormGroupDirective, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.FormControlName, _solicitacoes_components_solicitacoes_solicitacoes_component__WEBPACK_IMPORTED_MODULE_33__.SolicitacoesComponent, _alterar_perfil_components_alterar_perfil_alterar_perfil_component__WEBPACK_IMPORTED_MODULE_34__.AlterarPerfilComponent, primeng_dropdown__WEBPACK_IMPORTED_MODULE_7__.Dropdown, _components_listar_conj_dados_listar_conj_dados_component__WEBPACK_IMPORTED_MODULE_22__.ListarConjDadosComponent, _components_card_user_card_user_component__WEBPACK_IMPORTED_MODULE_23__.CardUserComponent];
 }, []);
 
 /***/ },

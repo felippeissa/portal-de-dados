@@ -22041,11 +22041,34 @@ html body div.p-tooltip div.p-tooltip-text {
   --text-color-secondary: var(--p-surface-500);
 }
 
-html {
-  font-size: 14px;
-}
-
 body {
   font-family: Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
   margin: 0;
+}
+
+/* Base de 10px: o PrimeNG tem alguns "1rem" fixos, fora do tema, pensados para 14px. */
+:where(.p-component) {
+  font-size: 1.4rem;
+}
+
+html .p-button:not(.p-button-sm, .p-button-lg),
+html .p-inputtext:not(.p-inputtext-sm, .p-inputtext-lg),
+html .p-textarea:not(.p-textarea-sm, .p-textarea-lg),
+html .p-autocomplete-input-chip input,
+html .p-inputchips-input-item input,
+html .p-datepicker-day-view,
+html .p-datepicker-time-picker span {
+  font-size: 1.4rem;
+}
+
+html .p-drawer-left .p-drawer,
+html .p-drawer-right .p-drawer {
+  width: 28rem;
+}
+
+/* Campo de tags: o foco já aparece na borda da caixa; o contorno de teclado no campo interno sobrava. */
+html .p-inputchips-input-item input:focus-visible,
+html .p-autocomplete-input-chip input:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
 }
