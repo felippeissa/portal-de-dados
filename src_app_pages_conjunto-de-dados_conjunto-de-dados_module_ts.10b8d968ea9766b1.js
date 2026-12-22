@@ -1954,12 +1954,14 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var src_app_modules_core_services_conjunto_dados_tipo_dado_recurso_service__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! src/app/modules/core/services/conjunto-dados/tipo-dado-recurso.service */ 85462);
 /* harmony import */ var src_app_modules_core_services_conjunto_dados_formato_tecnologia_service__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! src/app/modules/core/services/conjunto-dados/formato-tecnologia.service */ 89163);
 /* harmony import */ var src_app_modules_core_services_conjunto_dados_conjunto_dados_regras_service__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! src/app/modules/core/services/conjunto-dados/conjunto-dados-regras-service */ 40253);
-/* harmony import */ var _angular_common__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @angular/common */ 16213);
-/* harmony import */ var primeng_inputtext__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! primeng/inputtext */ 22242);
-/* harmony import */ var primeng_dropdown__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! primeng/dropdown */ 88150);
-/* harmony import */ var primeng_api__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! primeng/api */ 5779);
-/* harmony import */ var primeng_dialog__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! primeng/dialog */ 86781);
-/* harmony import */ var primeng_button__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! primeng/button */ 81141);
+/* harmony import */ var _angular_router__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @angular/router */ 83087);
+/* harmony import */ var _angular_common__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @angular/common */ 16213);
+/* harmony import */ var primeng_inputtext__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! primeng/inputtext */ 22242);
+/* harmony import */ var primeng_dropdown__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! primeng/dropdown */ 88150);
+/* harmony import */ var primeng_api__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! primeng/api */ 5779);
+/* harmony import */ var primeng_dialog__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! primeng/dialog */ 86781);
+/* harmony import */ var primeng_button__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! primeng/button */ 81141);
+
 
 
 
@@ -1977,422 +1979,497 @@ __webpack_require__.r(__webpack_exports__);
 const _c0 = () => ({
   width: "528px"
 });
-function DadosRecursosComponent_div_13_small_11_Template(rf, ctx) {
+function DadosRecursosComponent_div_13_small_10_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 40);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 26);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1, "Refer\u00EAncia de API \u00E9 obrigat\u00F3ria");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+}
+function DadosRecursosComponent_div_13_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 17);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](1, "div", 18);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](2, "div", 19)(3, "div", 20)(4, "div", 21)(5, "label", 22)(6, "span", 23);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](7, "*");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](8, " Refer\u00EAncia de API");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](9, "input", 24);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](10, DadosRecursosComponent_div_13_small_10_Template, 2, 0, "small", 25);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()()()();
+  }
+  if (rf & 2) {
+    const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](9);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("is-invalid", ctx_r0.referenciaApi.touched && !ctx_r0.referenciaApi.value.trim());
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("formControl", ctx_r0.referenciaApi);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r0.referenciaApi.touched && !ctx_r0.referenciaApi.value.trim());
+  }
+}
+function DadosRecursosComponent_div_14_small_11_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 26);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1, "Nome do recurso \u00E9 obrigat\u00F3rio");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
 }
-function DadosRecursosComponent_div_13_small_25_Template(rf, ctx) {
+function DadosRecursosComponent_div_14_small_25_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 40);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 26);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1, "Tipo do conjunto de dados \u00E9 obrigat\u00F3rio");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
 }
-function DadosRecursosComponent_div_13_label_33_Template(rf, ctx) {
+function DadosRecursosComponent_div_14_label_33_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "label", 27);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](1, "input", 41);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "label", 33);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](1, "input", 47);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](2, "span");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](3, "BI Corporativo");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()();
   }
 }
-function DadosRecursosComponent_div_13_small_34_Template(rf, ctx) {
+function DadosRecursosComponent_div_14_small_34_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 40);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 26);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1, " Formato do dado \u00E9 obrigat\u00F3rio ");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
 }
-function DadosRecursosComponent_div_13_ng_container_35_small_27_Template(rf, ctx) {
+function DadosRecursosComponent_div_14_div_35_small_6_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 40);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 26);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1, "URL de acesso \u00E9 obrigat\u00F3ria");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+}
+function DadosRecursosComponent_div_14_div_35_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 21)(1, "label", 30)(2, "span", 23);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](3, "*");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](4, " URL de acesso");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](5, "input", 48);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](6, DadosRecursosComponent_div_14_div_35_small_6_Template, 2, 0, "small", 25);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    let tmp_4_0;
+    let tmp_5_0;
+    const fg_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]().$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](5);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("is-invalid", ((tmp_4_0 = fg_r4.get("url")) == null ? null : tmp_4_0.touched) && !((tmp_4_0 = fg_r4.get("url")) == null ? null : tmp_4_0.value == null ? null : tmp_4_0.value.trim()));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ((tmp_5_0 = fg_r4.get("url")) == null ? null : tmp_5_0.touched) && !((tmp_5_0 = fg_r4.get("url")) == null ? null : tmp_5_0.value == null ? null : tmp_5_0.value.trim()));
+  }
+}
+function DadosRecursosComponent_div_14_ng_container_36_small_27_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 26);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
-    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](3);
+    const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](3);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate1"](" A descri\u00E7\u00E3o deve ter no m\u00E1ximo ", ctx_r2.MAX_DESCRICAO_RECURSO, " caracteres ");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate1"](" A descri\u00E7\u00E3o deve ter no m\u00E1ximo ", ctx_r0.MAX_DESCRICAO_RECURSO, " caracteres ");
   }
 }
-function DadosRecursosComponent_div_13_ng_container_35_small_32_Template(rf, ctx) {
+function DadosRecursosComponent_div_14_ng_container_36_small_32_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 40);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 26);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1, "C\u00F3digo Externo j\u00E1 cadastrado para outro conjunto de dados");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
 }
-function DadosRecursosComponent_div_13_ng_container_35_Template(rf, ctx) {
+function DadosRecursosComponent_div_14_ng_container_36_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementContainerStart"](0);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](1, "div", 42)(2, "label", 22);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](1, "div", 21)(2, "label", 30);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](3, "Usu\u00E1rio de Servi\u00E7o");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "p-dropdown", 43);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "p-dropdown", 49);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](5, "div", 21)(6, "label", 22);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](5, "div", 29)(6, "label", 30);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](7, "Data de Expira\u00E7\u00E3o");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](8, "input", 44);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](8, "input", 50);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](9, "div", 21)(10, "label", 22);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](9, "div", 29)(10, "label", 30);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](11, "ID do Cliente");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](12, "input", 45);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](12, "input", 51);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](13, "div", 21)(14, "label", 22);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](13, "div", 29)(14, "label", 30);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](15, "Espa\u00E7o de Trabalho");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](16, "input", 46);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](16, "input", 52);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](17, "div", 21)(18, "label", 22);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](17, "div", 29)(18, "label", 30);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](19, "ID do Relat\u00F3rio");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](20, "input", 47);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](20, "input", 53);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](21, "div", 42)(22, "label", 22);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](21, "div", 21)(22, "label", 30);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](23, "Descri\u00E7\u00E3o");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](24, "input", 48);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](25, "small", 49);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](24, "input", 54);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](25, "small", 55);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](26);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](27, DadosRecursosComponent_div_13_ng_container_35_small_27_Template, 2, 1, "small", 25);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](27, DadosRecursosComponent_div_14_ng_container_36_small_27_Template, 2, 1, "small", 25);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](28, "div", 42)(29, "label", 22);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](28, "div", 21)(29, "label", 30);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](30, "C\u00F3digo Externo");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](31, "input", 50);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](32, DadosRecursosComponent_div_13_ng_container_35_small_32_Template, 2, 0, "small", 25);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](31, "input", 56);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](32, DadosRecursosComponent_div_14_ng_container_36_small_32_Template, 2, 0, "small", 25);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementContainerEnd"]();
   }
   if (rf & 2) {
     const fg_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]().$implicit;
-    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+    const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("options", ctx_r2.serviceUserOptions)("placeholder", ctx_r2.serviceUserLoading ? "Carregando..." : "Selecione o Usu\u00E1rio de Servi\u00E7o")("loading", ctx_r2.serviceUserLoading)("showClear", true);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("options", ctx_r0.serviceUserOptions)("placeholder", ctx_r0.serviceUserLoading ? "Carregando..." : "Selecione o Usu\u00E1rio de Servi\u00E7o")("loading", ctx_r0.serviceUserLoading)("showClear", true);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](4);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("readonly", true);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](4);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("readonly", true);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](12);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵattribute"]("maxlength", ctx_r2.MAX_DESCRICAO_RECURSO);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵattribute"]("maxlength", ctx_r0.MAX_DESCRICAO_RECURSO);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("limite-proximo", ctx_r2.getDescricaoLength(fg_r4) >= 130)("limite-atingido", ctx_r2.getDescricaoLength(fg_r4) >= ctx_r2.MAX_DESCRICAO_RECURSO);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("limite-proximo", ctx_r0.getDescricaoLength(fg_r4) >= 130)("limite-atingido", ctx_r0.getDescricaoLength(fg_r4) >= ctx_r0.MAX_DESCRICAO_RECURSO);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"](" ", ctx_r2.getDescricaoLength(fg_r4), "/", ctx_r2.MAX_DESCRICAO_RECURSO, " ");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"](" ", ctx_r0.getDescricaoLength(fg_r4), "/", ctx_r0.MAX_DESCRICAO_RECURSO, " ");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r2.hasError(fg_r4, "description", "maxlength"));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r0.hasError(fg_r4, "description", "maxlength"));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("is-invalid", ctx_r2.hasError(fg_r4, "externalCode", "uniqueCode"));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("is-invalid", ctx_r0.hasError(fg_r4, "externalCode", "uniqueCode"));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r2.hasError(fg_r4, "externalCode", "uniqueCode"));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r0.hasError(fg_r4, "externalCode", "uniqueCode"));
   }
 }
-function DadosRecursosComponent_div_13_ng_container_36_small_7_Template(rf, ctx) {
+function DadosRecursosComponent_div_14_ng_container_37_small_7_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 40);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 26);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
-    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](3);
+    const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](3);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate1"](" A descri\u00E7\u00E3o deve ter no m\u00E1ximo ", ctx_r2.MAX_DESCRICAO_RECURSO, " caracteres ");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate1"](" A descri\u00E7\u00E3o deve ter no m\u00E1ximo ", ctx_r0.MAX_DESCRICAO_RECURSO, " caracteres ");
   }
 }
-function DadosRecursosComponent_div_13_ng_container_36_div_17_Template(rf, ctx) {
+function DadosRecursosComponent_div_14_ng_container_37_ng_container_8_div_10_Template(rf, ctx) {
   if (rf & 1) {
     const _r6 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 59);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](1, "i", 60);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](2, "span", 61);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 65);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](1, "i", 66);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](2, "span", 67);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](3, "Arquivo salvo no servidor");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](4, "button", 62);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("click", function DadosRecursosComponent_div_13_ng_container_36_div_17_Template_button_click_4_listener() {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](4, "button", 68);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("click", function DadosRecursosComponent_div_14_ng_container_37_ng_container_8_div_10_Template_button_click_4_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r6);
-      const i_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](2).index;
-      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r2.removeFile(i_r2));
+      const i_r3 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](3).index;
+      const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r0.removeFile(i_r3));
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](5, "i", 63);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](5, "i", 69);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()();
   }
 }
-function DadosRecursosComponent_div_13_ng_container_36_div_18_Template(rf, ctx) {
+function DadosRecursosComponent_div_14_ng_container_37_ng_container_8_div_11_Template(rf, ctx) {
   if (rf & 1) {
     const _r7 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 64);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](1, "i", 65);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](2, "span", 61);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 70);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](1, "i", 71);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](2, "span", 67);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](3);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](4, "button", 66);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("click", function DadosRecursosComponent_div_13_ng_container_36_div_18_Template_button_click_4_listener() {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](4, "button", 72);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("click", function DadosRecursosComponent_div_14_ng_container_37_ng_container_8_div_11_Template_button_click_4_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r7);
-      const i_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](2).index;
-      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r2.removeFile(i_r2));
+      const i_r3 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](3).index;
+      const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r0.removeFile(i_r3));
     });
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnamespaceSVG"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](5, "svg", 67);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](6, "path", 68);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](5, "svg", 73);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](6, "path", 74);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()()();
   }
   if (rf & 2) {
-    let tmp_5_0;
-    const fg_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](2).$implicit;
+    let tmp_6_0;
+    const fg_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](3).$implicit;
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](3);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"]((tmp_5_0 = fg_r4.get("fileName")) == null ? null : tmp_5_0.value);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"]((tmp_6_0 = fg_r4.get("fileName")) == null ? null : tmp_6_0.value);
   }
 }
-function DadosRecursosComponent_div_13_ng_container_36_small_19_Template(rf, ctx) {
+function DadosRecursosComponent_div_14_ng_container_37_ng_container_8_small_12_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 40);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 26);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1, "Tamanho permitido de 30MB");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
 }
-function DadosRecursosComponent_div_13_ng_container_36_small_24_Template(rf, ctx) {
+function DadosRecursosComponent_div_14_ng_container_37_ng_container_8_small_17_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 40);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 26);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1, " A URL informada n\u00E3o est\u00E1 no formato esperado. Verifique o endere\u00E7o informado para realizar a publica\u00E7\u00E3o. ");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
 }
-function DadosRecursosComponent_div_13_ng_container_36_small_25_Template(rf, ctx) {
+function DadosRecursosComponent_div_14_ng_container_37_ng_container_8_small_18_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 69);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 75);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1, " Informe apenas um dos campos: URL ou Arquivo de Dados. ");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
 }
-function DadosRecursosComponent_div_13_ng_container_36_small_30_Template(rf, ctx) {
+function DadosRecursosComponent_div_14_ng_container_37_ng_container_8_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 40);
+    const _r5 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵgetCurrentView"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementContainerStart"](0);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](1, "div", 21)(2, "label", 30);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](3, " Arquivo de Dados (M\u00E1ximo de 30 Mega Bytes) ");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](4, "div", 57)(5, "label", 58);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](6, "i", 59);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](7, "span");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](8, "Carregar Arquivo");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](9, "input", 60);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("change", function DadosRecursosComponent_div_14_ng_container_37_ng_container_8_Template_input_change_9_listener($event) {
+      _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r5);
+      const i_r3 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](2).index;
+      const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r0.onPickFile(i_r3, $event));
+    });
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](10, DadosRecursosComponent_div_14_ng_container_37_ng_container_8_div_10_Template, 6, 0, "div", 61)(11, DadosRecursosComponent_div_14_ng_container_37_ng_container_8_div_11_Template, 7, 1, "div", 62);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](12, DadosRecursosComponent_div_14_ng_container_37_ng_container_8_small_12_Template, 2, 0, "small", 25);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](13, "div", 21)(14, "label", 30);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](15, "URL");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](16, "input", 63);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](17, DadosRecursosComponent_div_14_ng_container_37_ng_container_8_small_17_Template, 2, 0, "small", 25);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](18, DadosRecursosComponent_div_14_ng_container_37_ng_container_8_small_18_Template, 2, 0, "small", 64);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementContainerEnd"]();
+  }
+  if (rf & 2) {
+    let tmp_6_0;
+    let tmp_7_0;
+    const ctx_r7 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](2);
+    const fg_r4 = ctx_r7.$implicit;
+    const i_r3 = ctx_r7.index;
+    const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](5);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("is-invalid-border", ctx_r0.hasError(fg_r4, "file", "maxFileSize") || ctx_r0.hasGroupError(fg_r4, "urlAndFile"));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](5);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ((tmp_6_0 = fg_r4.get("fileName")) == null ? null : tmp_6_0.value) === "arquivo-salvo" && !((tmp_6_0 = fg_r4.get("file")) == null ? null : tmp_6_0.value));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ((tmp_7_0 = fg_r4.get("fileName")) == null ? null : tmp_7_0.value) && ((tmp_7_0 = fg_r4.get("fileName")) == null ? null : tmp_7_0.value) !== "arquivo-salvo" && !ctx_r0.hasError(fg_r4, "file", "maxFileSize"));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r0.hasError(fg_r4, "file", "maxFileSize"));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("is-invalid", ctx_r0.hasGroupError(fg_r4, "urlAndFile") || ctx_r0.isUrlPowerBiInvalida(i_r3));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r0.isUrlPowerBiInvalida(i_r3));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r0.hasGroupError(fg_r4, "urlAndFile"));
+  }
+}
+function DadosRecursosComponent_div_14_ng_container_37_small_13_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "small", 26);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1, "C\u00F3digo Externo j\u00E1 cadastrado para outro conjunto de dados");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
 }
-function DadosRecursosComponent_div_13_ng_container_36_Template(rf, ctx) {
+function DadosRecursosComponent_div_14_ng_container_37_Template(rf, ctx) {
   if (rf & 1) {
-    const _r5 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵgetCurrentView"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementContainerStart"](0);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](1, "div", 42)(2, "label", 22);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](1, "div", 21)(2, "label", 30);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](3, "Descri\u00E7\u00E3o");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "input", 48);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](5, "small", 49);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "input", 54);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](5, "small", 55);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](6);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](7, DadosRecursosComponent_div_13_ng_container_36_small_7_Template, 2, 1, "small", 25);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](7, DadosRecursosComponent_div_14_ng_container_37_small_7_Template, 2, 1, "small", 25);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](8, "div", 42)(9, "label", 22);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](10, " Arquivo de Dados (M\u00E1ximo de 30 Mega Bytes) ");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](8, DadosRecursosComponent_div_14_ng_container_37_ng_container_8_Template, 19, 9, "ng-container", 44);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](9, "div", 21)(10, "label", 30);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](11, "C\u00F3digo Externo");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](11, "div", 51)(12, "label", 52);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](13, "i", 53);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](14, "span");
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](15, "Carregar Arquivo");
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](16, "input", 54);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("change", function DadosRecursosComponent_div_13_ng_container_36_Template_input_change_16_listener($event) {
-      _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r5);
-      const i_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]().index;
-      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r2.onPickFile(i_r2, $event));
-    });
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](17, DadosRecursosComponent_div_13_ng_container_36_div_17_Template, 6, 0, "div", 55)(18, DadosRecursosComponent_div_13_ng_container_36_div_18_Template, 7, 1, "div", 56);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](19, DadosRecursosComponent_div_13_ng_container_36_small_19_Template, 2, 0, "small", 25);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](20, "div", 42)(21, "label", 22);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](22, "URL");
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](23, "input", 57);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](24, DadosRecursosComponent_div_13_ng_container_36_small_24_Template, 2, 0, "small", 25);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](25, DadosRecursosComponent_div_13_ng_container_36_small_25_Template, 2, 0, "small", 58);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](26, "div", 42)(27, "label", 22);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](28, "C\u00F3digo Externo");
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](29, "input", 50);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](30, DadosRecursosComponent_div_13_ng_container_36_small_30_Template, 2, 0, "small", 25);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](12, "input", 56);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](13, DadosRecursosComponent_div_14_ng_container_37_small_13_Template, 2, 0, "small", 25);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementContainerEnd"]();
   }
   if (rf & 2) {
-    let tmp_10_0;
-    let tmp_11_0;
     const ctx_r7 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
     const fg_r4 = ctx_r7.$implicit;
-    const i_r2 = ctx_r7.index;
-    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+    const i_r3 = ctx_r7.index;
+    const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵattribute"]("maxlength", ctx_r2.MAX_DESCRICAO_RECURSO);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵattribute"]("maxlength", ctx_r0.MAX_DESCRICAO_RECURSO);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("limite-proximo", ctx_r2.getDescricaoLength(fg_r4) >= 130)("limite-atingido", ctx_r2.getDescricaoLength(fg_r4) >= ctx_r2.MAX_DESCRICAO_RECURSO);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("limite-proximo", ctx_r0.getDescricaoLength(fg_r4) >= 130)("limite-atingido", ctx_r0.getDescricaoLength(fg_r4) >= ctx_r0.MAX_DESCRICAO_RECURSO);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"](" ", ctx_r2.getDescricaoLength(fg_r4), "/", ctx_r2.MAX_DESCRICAO_RECURSO, " ");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"](" ", ctx_r0.getDescricaoLength(fg_r4), "/", ctx_r0.MAX_DESCRICAO_RECURSO, " ");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r2.hasError(fg_r4, "description", "maxlength"));
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](5);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("is-invalid-border", ctx_r2.hasError(fg_r4, "file", "maxFileSize") || ctx_r2.hasGroupError(fg_r4, "urlAndFile"));
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](5);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ((tmp_10_0 = fg_r4.get("fileName")) == null ? null : tmp_10_0.value) === "arquivo-salvo" && !((tmp_10_0 = fg_r4.get("file")) == null ? null : tmp_10_0.value));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r0.hasError(fg_r4, "description", "maxlength"));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ((tmp_11_0 = fg_r4.get("fileName")) == null ? null : tmp_11_0.value) && ((tmp_11_0 = fg_r4.get("fileName")) == null ? null : tmp_11_0.value) !== "arquivo-salvo" && !ctx_r2.hasError(fg_r4, "file", "maxFileSize"));
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r2.hasError(fg_r4, "file", "maxFileSize"));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r0.pedeEnderecoApi(i_r3));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("is-invalid", ctx_r2.hasGroupError(fg_r4, "urlAndFile") || ctx_r2.isUrlPowerBiInvalida(i_r2));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("is-invalid", ctx_r0.hasError(fg_r4, "externalCode", "uniqueCode"));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r2.isUrlPowerBiInvalida(i_r2));
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r2.hasGroupError(fg_r4, "urlAndFile"));
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("is-invalid", ctx_r2.hasError(fg_r4, "externalCode", "uniqueCode"));
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r2.hasError(fg_r4, "externalCode", "uniqueCode"));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r0.hasError(fg_r4, "externalCode", "uniqueCode"));
   }
 }
-function DadosRecursosComponent_div_13_Template(rf, ctx) {
+function DadosRecursosComponent_div_14_Template(rf, ctx) {
   if (rf & 1) {
-    const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 16);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](1, "div", 17);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](2, "div", 18)(3, "div", 19)(4, "div", 20)(5, "div", 21)(6, "label", 22)(7, "span", 23);
+    const _r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵgetCurrentView"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 27);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](1, "div", 18);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](2, "div", 19)(3, "div", 20)(4, "div", 28)(5, "div", 29)(6, "label", 30)(7, "span", 23);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](8, "*");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](9, " Nome ");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](10, "input", 24);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](11, DadosRecursosComponent_div_13_small_11_Template, 2, 0, "small", 25);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](10, "input", 31);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](11, DadosRecursosComponent_div_14_small_11_Template, 2, 0, "small", 25);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](12, "div", 26)(13, "label", 27)(14, "input", 28);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("change", function DadosRecursosComponent_div_13_Template_input_change_14_listener($event) {
-      const i_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r1).index;
-      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r2.setMainItem(i_r2, $event));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](12, "div", 32)(13, "label", 33)(14, "input", 34);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("change", function DadosRecursosComponent_div_14_Template_input_change_14_listener($event) {
+      const i_r3 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r2).index;
+      const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r0.setMainItem(i_r3, $event));
     });
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](15, "span");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](16, "Esse \u00E9 o dado Principal");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()()()();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](17, "div", 29)(18, "div", 30)(19, "div", 31)(20, "label", 22)(21, "span", 23);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](17, "div", 35)(18, "div", 36)(19, "div", 37)(20, "label", 30)(21, "span", 23);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](22, "*");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](23, " Tipo de Dados / Recursos ");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](24, "p-dropdown", 32);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](25, DadosRecursosComponent_div_13_small_25_Template, 2, 0, "small", 25);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](24, "p-dropdown", 38);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](25, DadosRecursosComponent_div_14_small_25_Template, 2, 0, "small", 25);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](26, "div", 33)(27, "label", 22)(28, "span", 23);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](26, "div", 39)(27, "label", 30)(28, "span", 23);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](29, "*");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](30, " Formato do Dado ");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](31, "div", 34);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](32, "p-dropdown", 35);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](33, DadosRecursosComponent_div_13_label_33_Template, 4, 0, "label", 36);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](31, "div", 40);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](32, "p-dropdown", 41);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](33, DadosRecursosComponent_div_14_label_33_Template, 4, 0, "label", 42);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](34, DadosRecursosComponent_div_13_small_34_Template, 2, 0, "small", 25);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](34, DadosRecursosComponent_div_14_small_34_Template, 2, 0, "small", 25);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](35, DadosRecursosComponent_div_13_ng_container_35_Template, 33, 17, "ng-container", 37)(36, DadosRecursosComponent_div_13_ng_container_36_Template, 31, 20, "ng-container", 37);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](35, DadosRecursosComponent_div_14_div_35_Template, 7, 3, "div", 43)(36, DadosRecursosComponent_div_14_ng_container_36_Template, 33, 17, "ng-container", 44)(37, DadosRecursosComponent_div_14_ng_container_37_Template, 14, 12, "ng-container", 44);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](37, "button", 38);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpipe"](38, "async");
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("click", function DadosRecursosComponent_div_13_Template_button_click_37_listener() {
-      const i_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r1).index;
-      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r2.excluirItem(i_r2));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](38, "button", 45);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpipe"](39, "async");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("click", function DadosRecursosComponent_div_14_Template_button_click_38_listener() {
+      const i_r3 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r2).index;
+      const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r0.excluirItem(i_r3));
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](39, "i", 39);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](40, "i", 46);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()()();
   }
   if (rf & 2) {
     let tmp_3_0;
     let tmp_17_0;
     const fg_r4 = ctx.$implicit;
-    const i_r2 = ctx.index;
-    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+    const i_r3 = ctx.index;
+    const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("field-card--principal", (tmp_3_0 = fg_r4.get("isMain")) == null ? null : tmp_3_0.value);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("formGroup", fg_r4);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](10);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("is-invalid", ctx_r2.hasError(fg_r4, "name", "required"));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("is-invalid", ctx_r0.hasError(fg_r4, "name", "required"));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r2.hasError(fg_r4, "name", "required"));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r0.hasError(fg_r4, "name", "required"));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](13);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("ng-invalid", ctx_r2.hasError(fg_r4, "resourceType", "required"))("ng-dirty", ctx_r2.hasError(fg_r4, "resourceType", "required"));
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("options", ctx_r2.resourceTypeOptions)("placeholder", ctx_r2.resourceTypeLoading ? "Carregando..." : "Selecione")("loading", ctx_r2.resourceTypeLoading)("showClear", false);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("ng-invalid", ctx_r0.hasError(fg_r4, "resourceType", "required"))("ng-dirty", ctx_r0.hasError(fg_r4, "resourceType", "required"));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("options", ctx_r0.resourceTypeOptions)("placeholder", ctx_r0.resourceTypeLoading ? "Carregando..." : "Selecione")("loading", ctx_r0.resourceTypeLoading)("showClear", false);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r2.hasError(fg_r4, "resourceType", "required"));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r0.hasError(fg_r4, "resourceType", "required"));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](7);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("options", ctx_r2.getFormatoOpcoes(i_r2))("placeholder", ctx_r2.isFormatoLoading(i_r2) ? "Carregando..." : "Selecione")("loading", ctx_r2.isFormatoLoading(i_r2))("disabled", !((tmp_17_0 = fg_r4.get("resourceType")) == null ? null : tmp_17_0.value))("showClear", false);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("options", ctx_r0.getFormatoOpcoes(i_r3))("placeholder", ctx_r0.isFormatoLoading(i_r3) ? "Carregando..." : "Selecione")("loading", ctx_r0.isFormatoLoading(i_r3))("disabled", !((tmp_17_0 = fg_r4.get("resourceType")) == null ? null : tmp_17_0.value))("showClear", false);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r2.isFormatoBi(i_r2));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r0.isFormatoBi(i_r3));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r2.hasError(fg_r4, "dataFormat", "required"));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r0.hasError(fg_r4, "dataFormat", "required"));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r0.versao === "a" && ctx_r0.isTipoApi(i_r3));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", fg_r4.get("isCorporateBI").value);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !fg_r4.get("isCorporateBI").value);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("disabled", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpipeBind1"](38, 25, ctx_r2.podeEditarRecursos$) !== true);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("disabled", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpipeBind1"](39, 26, ctx_r0.podeEditarRecursos$) !== true);
   }
 }
-function DadosRecursosComponent_ng_template_15_Template(rf, ctx) {
+function DadosRecursosComponent_ng_template_16_Template(rf, ctx) {
   if (rf & 1) {
     const _r9 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 70)(1, "span", 71);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 76)(1, "span", 77);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](2);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](3, "button", 72);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("click", function DadosRecursosComponent_ng_template_15_Template_button_click_3_listener() {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](3, "button", 78);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("click", function DadosRecursosComponent_ng_template_16_Template_button_click_3_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r9);
-      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r2.fecharModais());
+      const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r0.fecharModais());
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "img", 73);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "img", 79);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()();
   }
   if (rf & 2) {
-    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+    const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](ctx_r2.dialogConfig.title);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](ctx_r0.dialogConfig.title);
   }
 }
-function DadosRecursosComponent_p_button_20_Template(rf, ctx) {
+function DadosRecursosComponent_p_button_21_Template(rf, ctx) {
   if (rf & 1) {
     const _r10 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "p-button", 74);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("onClick", function DadosRecursosComponent_p_button_20_Template_p_button_onClick_0_listener() {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "p-button", 80);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("onClick", function DadosRecursosComponent_p_button_21_Template_p_button_onClick_0_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r10);
-      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r2.fecharModais());
+      const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r0.fecharModais());
     });
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
-    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("label", ctx_r2.dialogConfig.cancelLabel);
+    const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("label", ctx_r0.dialogConfig.cancelLabel);
   }
 }
 class DadosRecursosComponent {
-  constructor(fb, controlContainer, usuarioServicoService, tipoDadoRecursoService, formatoTecnologiaService, regras) {
+  constructor(fb, controlContainer, usuarioServicoService, tipoDadoRecursoService, formatoTecnologiaService, regras, route) {
     this.fb = fb;
     this.controlContainer = controlContainer;
     this.usuarioServicoService = usuarioServicoService;
     this.tipoDadoRecursoService = tipoDadoRecursoService;
     this.formatoTecnologiaService = formatoTecnologiaService;
     this.regras = regras;
+    this.route = route;
     this.isConjuntoPublicado = false;
     this.statusConjunto = null;
     this.confirmDeleteVisible = false;
@@ -2420,6 +2497,12 @@ class DadosRecursosComponent {
     this.serviceUserOptions = [];
     this.serviceUserLoading = false;
     this.serviceUserMap = new Map();
+    /** Teste de usabilidade: /inserir/A ou /inserir/B. Nulo = formulário atual. */
+    this.versao = null;
+    /** Versão B: um único campo para todos os recursos do tipo API. */
+    this.referenciaApi = new _angular_forms__WEBPACK_IMPORTED_MODULE_0__.FormControl('', {
+      nonNullable: true
+    });
     this.dialogVisible = false;
     this.dialogMode = null;
     this.dialogConfig = {
@@ -2443,6 +2526,17 @@ class DadosRecursosComponent {
     }
   }
   ngOnInit() {
+    this.route.paramMap.subscribe(parametros => {
+      const versao = parametros.get('versao')?.toLowerCase();
+      this.versao = versao === 'a' || versao === 'b' ? versao : null;
+    });
+    this.referenciaApi.valueChanges.subscribe(endereco => {
+      this.items?.controls.forEach((fg, i) => {
+        if (this.isTipoApi(i)) {
+          fg.get('url')?.setValue(endereco);
+        }
+      });
+    });
     this.carregarUsuariosServico();
     this.carregarTiposDadoRecurso();
     const status = this.statusConjunto ?? '';
@@ -2725,6 +2819,24 @@ class DadosRecursosComponent {
     });
     fg.get('resourceType')?.valueChanges.subscribe(idTipo => {
       const indexAtual = this.items.controls.indexOf(fg);
+      if (this.versao) {
+        if (this.isTipoApi(indexAtual)) {
+          fg.patchValue({
+            file: null,
+            fileName: '',
+            url: this.versao === 'b' ? this.referenciaApi.value : ''
+          }, {
+            emitEvent: false
+          });
+        } else {
+          fg.patchValue({
+            url: ''
+          }, {
+            emitEvent: false
+          });
+        }
+        fg.get('url')?.markAsUntouched();
+      }
       if (idTipo != null) {
         this.carregarFormatosPorTipo(idTipo, indexAtual);
         // carregarFormatosPorTipo reseta dataFormat com emitEvent:false,
@@ -2786,6 +2898,10 @@ class DadosRecursosComponent {
     if (!recursos || recursos.length === 0) {
       return;
     }
+    const comApi = recursos.find(r => String(r.tipoDadoRecurso ?? '').toLowerCase() === 'api');
+    this.referenciaApi.setValue(comApi?.urlDocumento ?? '', {
+      emitEvent: false
+    });
     recursos.forEach(recurso => {
       const isMain = recurso.isDadoPrincipal ?? false;
       const fg = this.buildItemFormGroup(isMain);
@@ -2832,6 +2948,18 @@ class DadosRecursosComponent {
         });
       }
     });
+  }
+  isTipoApi(index) {
+    const valor = this.items.at(index)?.get('resourceType')?.value;
+    const opcao = this.resourceTypeOptions.find(o => o.value === valor);
+    return (opcao?.label ?? '').toLowerCase().trim() === 'api';
+  }
+  /** Nas versões A e B, o recurso do tipo API usa só o endereço de acesso. */
+  pedeEnderecoApi(index) {
+    return this.versao !== null && this.isTipoApi(index);
+  }
+  get temRecursoApi() {
+    return this.items.controls.some((_, i) => this.isTipoApi(i));
   }
   isTipoPainel(index) {
     const fg = this.items.at(index);
@@ -2880,6 +3008,12 @@ class DadosRecursosComponent {
   }
   todosItensValidos() {
     if (this.items.length === 0) {
+      return false;
+    }
+    const semEndereco = this.items.controls.some((fg, i) => this.pedeEnderecoApi(i) && !String(fg.get('url')?.value ?? '').trim());
+    if (semEndereco) {
+      this.items.markAllAsTouched();
+      this.referenciaApi.markAsTouched();
       return false;
     }
     return this.items.controls.every((ctrl, index) => {
@@ -3000,7 +3134,7 @@ class DadosRecursosComponent {
   }
   static {
     this.ɵfac = function DadosRecursosComponent_Factory(__ngFactoryType__) {
-      return new (__ngFactoryType__ || DadosRecursosComponent)(_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdirectiveInject"](_angular_forms__WEBPACK_IMPORTED_MODULE_0__.FormBuilder), _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdirectiveInject"](_angular_forms__WEBPACK_IMPORTED_MODULE_0__.ControlContainer), _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdirectiveInject"](src_app_modules_core_services_conjunto_dados_usuario_servico_service__WEBPACK_IMPORTED_MODULE_3__.UsuarioServicoService), _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdirectiveInject"](src_app_modules_core_services_conjunto_dados_tipo_dado_recurso_service__WEBPACK_IMPORTED_MODULE_4__.TipoDadoRecursoService), _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdirectiveInject"](src_app_modules_core_services_conjunto_dados_formato_tecnologia_service__WEBPACK_IMPORTED_MODULE_5__.FormatoTecnologiaService), _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdirectiveInject"](src_app_modules_core_services_conjunto_dados_conjunto_dados_regras_service__WEBPACK_IMPORTED_MODULE_6__.ConjuntoDadosRegrasService));
+      return new (__ngFactoryType__ || DadosRecursosComponent)(_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdirectiveInject"](_angular_forms__WEBPACK_IMPORTED_MODULE_0__.FormBuilder), _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdirectiveInject"](_angular_forms__WEBPACK_IMPORTED_MODULE_0__.ControlContainer), _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdirectiveInject"](src_app_modules_core_services_conjunto_dados_usuario_servico_service__WEBPACK_IMPORTED_MODULE_3__.UsuarioServicoService), _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdirectiveInject"](src_app_modules_core_services_conjunto_dados_tipo_dado_recurso_service__WEBPACK_IMPORTED_MODULE_4__.TipoDadoRecursoService), _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdirectiveInject"](src_app_modules_core_services_conjunto_dados_formato_tecnologia_service__WEBPACK_IMPORTED_MODULE_5__.FormatoTecnologiaService), _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdirectiveInject"](src_app_modules_core_services_conjunto_dados_conjunto_dados_regras_service__WEBPACK_IMPORTED_MODULE_6__.ConjuntoDadosRegrasService), _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdirectiveInject"](_angular_router__WEBPACK_IMPORTED_MODULE_7__.ActivatedRoute));
     };
   }
   static {
@@ -3013,9 +3147,9 @@ class DadosRecursosComponent {
       },
       standalone: false,
       features: [_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵNgOnChangesFeature"]],
-      decls: 22,
-      vars: 18,
-      consts: [[1, "cfg"], [1, "cfg__head"], [1, "cfg__text"], [1, "cfg__title"], [1, "cfg__subtitle"], ["type", "button", 1, "cfg__add", 3, "click", "disabled"], [1, "cfg__plus"], [1, "cfg__list"], ["class", "field-card", 3, "field-card--principal", "formGroup", 4, "ngFor", "ngForOf", "ngForTrackBy"], ["styleClass", "custom-delete-dialog", 3, "visibleChange", "visible", "modal", "closable", "draggable", "resizable", "baseZIndex"], ["pTemplate", "header"], [1, "delete-dialog-content"], [1, "delete-message"], [1, "delete-actions"], ["styleClass", "btn-cancelar", 3, "label", "onClick", 4, "ngIf"], [3, "onClick", "label", "styleClass"], [1, "field-card", 3, "formGroup"], ["aria-hidden", "true", 1, "field-card__left-bar"], [1, "field-card__main"], [1, "field-card__content"], [1, "field-grid"], [1, "form-field"], [1, "form-label"], [1, "req"], ["pInputText", "", "type", "text", "placeholder", "Ex.: Documento de Identifica\u00E7\u00E3o", "formControlName", "name", 1, "form-input"], ["class", "error-msg", 4, "ngIf"], [1, "form-field", 2, "justify-content", "flex-end"], [1, "chk"], ["type", "checkbox", "formControlName", "isMain", 3, "change"], [1, "field-card__body"], [1, "tipo-formato-row", "field--full"], [1, "form-field", "tipo-col"], ["formControlName", "resourceType", "optionLabel", "label", "optionValue", "value", "styleClass", "w-full", "appendTo", "body", 3, "options", "placeholder", "loading", "showClear"], [1, "form-field", "formato-col"], [1, "formato-bi-inline"], ["formControlName", "dataFormat", "optionLabel", "name", "optionValue", "code", "styleClass", "w-full", "appendTo", "body", 3, "options", "placeholder", "loading", "disabled", "showClear"], ["class", "chk", 4, "ngIf"], [4, "ngIf"], ["type", "button", "title", "Remover", 1, "icon-btn", 3, "click", "disabled"], [1, "pi", "pi-trash", 2, "font-size", "1.8rem", "color", "#e53935"], [1, "error-msg"], ["type", "checkbox", "formControlName", "isCorporateBI"], [1, "form-field", "field--full"], ["formControlName", "serviceUser", "optionLabel", "label", "optionValue", "value", "styleClass", "w-full", "appendTo", "body", 3, "options", "placeholder", "loading", "showClear"], ["pInputText", "", "type", "text", "placeholder", "00/00/0000", "formControlName", "expirationDate", "tabindex", "-1", 1, "form-input", "form-input--gray", 3, "readonly"], ["pInputText", "", "type", "text", "aria-label", "ID cliente", "formControlName", "clientId", "tabindex", "-1", 1, "form-input", "form-input--gray", 3, "readonly"], ["pInputText", "", "type", "text", "placeholder", "Digite o ID do Espa\u00E7o de Trabalho", "formControlName", "workspaceId", 1, "form-input"], ["pInputText", "", "type", "text", "placeholder", "Digite o ID do Relat\u00F3rio", "formControlName", "reportId", 1, "form-input"], ["pInputText", "", "type", "text", "placeholder", "Texto de apoio a ser exibido abaixo do dado/recurso", "formControlName", "description", 1, "form-input"], [1, "contador-caracteres"], ["pInputText", "", "type", "text", "placeholder", "Digite o C\u00F3digo Externo", "formControlName", "externalCode", 1, "form-input"], [1, "upload-row"], [1, "upload-btn"], ["aria-hidden", "true", 1, "pi", "pi-upload", 2, "font-size", "1.6rem"], ["type", "file", "hidden", "", 3, "change"], ["class", "file-pill file-pill--salvo", "title", "Arquivo salvo anteriormente no servidor", 4, "ngIf"], ["class", "file-pill", 4, "ngIf"], ["pInputText", "", "type", "text", "placeholder", "Endere\u00E7o / URL", "formControlName", "url", 1, "form-input"], ["class", "error-msg field--full", "style", "margin-top: -1rem", 4, "ngIf"], ["title", "Arquivo salvo anteriormente no servidor", 1, "file-pill", "file-pill--salvo"], ["alt", "", "aria-hidden", "true", 1, "pi", "pi-file"], [1, "file-pill__name"], ["type", "button", "aria-label", "Remover arquivo salvo", "title", "Substituir arquivo", 1, "file-pill__remove", 3, "click"], [1, "pi", "pi-trash", 2, "font-size", "1.6rem", "color", "#5E6C84"], [1, "file-pill"], ["aria-hidden", "true", 1, "pi", "pi-file", "file-pill__icon"], ["type", "button", "aria-label", "Remover arquivo", "title", "Remover", 1, "file-pill__remove", 3, "click"], ["width", "24", "height", "24", "viewBox", "0 0 24 24", "fill", "none", "xmlns", "http://www.w3.org/2000/svg"], ["d", "M18 6L6 18M6 6L18 18", "stroke", "#5E6C84", "stroke-width", "2", "stroke-linecap", "round", "stroke-linejoin", "round"], [1, "error-msg", "field--full", 2, "margin-top", "-1rem"], [1, "custom-header"], [1, "delete-title"], ["type", "button", 1, "custom-close-btn", 3, "click"], ["src", "assets/images/close.svg", "alt", "Fechar"], ["styleClass", "btn-cancelar", 3, "onClick", "label"]],
+      decls: 23,
+      vars: 19,
+      consts: [[1, "cfg"], [1, "cfg__head"], [1, "cfg__text"], [1, "cfg__title"], [1, "cfg__subtitle"], ["type", "button", 1, "cfg__add", 3, "click", "disabled"], [1, "cfg__plus"], [1, "cfg__list"], ["class", "field-card", 4, "ngIf"], ["class", "field-card", 3, "field-card--principal", "formGroup", 4, "ngFor", "ngForOf", "ngForTrackBy"], ["styleClass", "custom-delete-dialog", 3, "visibleChange", "visible", "modal", "closable", "draggable", "resizable", "baseZIndex"], ["pTemplate", "header"], [1, "delete-dialog-content"], [1, "delete-message"], [1, "delete-actions"], ["styleClass", "btn-cancelar", 3, "label", "onClick", 4, "ngIf"], [3, "onClick", "label", "styleClass"], [1, "field-card"], ["aria-hidden", "true", 1, "field-card__left-bar"], [1, "field-card__main"], [1, "field-card__content"], [1, "form-field", "field--full"], ["for", "referenciaApi", 1, "form-label"], [1, "req"], ["pInputText", "", "id", "referenciaApi", "type", "text", "placeholder", "Digite aqui a URL de acesso", 1, "form-input", 3, "formControl"], ["class", "error-msg", 4, "ngIf"], [1, "error-msg"], [1, "field-card", 3, "formGroup"], [1, "field-grid"], [1, "form-field"], [1, "form-label"], ["pInputText", "", "type", "text", "placeholder", "Ex.: Documento de Identifica\u00E7\u00E3o", "formControlName", "name", 1, "form-input"], [1, "form-field", 2, "justify-content", "flex-end"], [1, "chk"], ["type", "checkbox", "formControlName", "isMain", 3, "change"], [1, "field-card__body"], [1, "tipo-formato-row", "field--full"], [1, "form-field", "tipo-col"], ["formControlName", "resourceType", "optionLabel", "label", "optionValue", "value", "styleClass", "w-full", "appendTo", "body", 3, "options", "placeholder", "loading", "showClear"], [1, "form-field", "formato-col"], [1, "formato-bi-inline"], ["formControlName", "dataFormat", "optionLabel", "name", "optionValue", "code", "styleClass", "w-full", "appendTo", "body", 3, "options", "placeholder", "loading", "disabled", "showClear"], ["class", "chk", 4, "ngIf"], ["class", "form-field field--full", 4, "ngIf"], [4, "ngIf"], ["type", "button", "title", "Remover", 1, "icon-btn", 3, "click", "disabled"], [1, "pi", "pi-trash", 2, "font-size", "1.8rem", "color", "#e53935"], ["type", "checkbox", "formControlName", "isCorporateBI"], ["pInputText", "", "type", "text", "placeholder", "Digite aqui a URL de acesso", "formControlName", "url", 1, "form-input"], ["formControlName", "serviceUser", "optionLabel", "label", "optionValue", "value", "styleClass", "w-full", "appendTo", "body", 3, "options", "placeholder", "loading", "showClear"], ["pInputText", "", "type", "text", "placeholder", "00/00/0000", "formControlName", "expirationDate", "tabindex", "-1", 1, "form-input", "form-input--gray", 3, "readonly"], ["pInputText", "", "type", "text", "aria-label", "ID cliente", "formControlName", "clientId", "tabindex", "-1", 1, "form-input", "form-input--gray", 3, "readonly"], ["pInputText", "", "type", "text", "placeholder", "Digite o ID do Espa\u00E7o de Trabalho", "formControlName", "workspaceId", 1, "form-input"], ["pInputText", "", "type", "text", "placeholder", "Digite o ID do Relat\u00F3rio", "formControlName", "reportId", 1, "form-input"], ["pInputText", "", "type", "text", "placeholder", "Texto de apoio a ser exibido abaixo do dado/recurso", "formControlName", "description", 1, "form-input"], [1, "contador-caracteres"], ["pInputText", "", "type", "text", "placeholder", "Digite o C\u00F3digo Externo", "formControlName", "externalCode", 1, "form-input"], [1, "upload-row"], [1, "upload-btn"], ["aria-hidden", "true", 1, "pi", "pi-upload", 2, "font-size", "1.6rem"], ["type", "file", "hidden", "", 3, "change"], ["class", "file-pill file-pill--salvo", "title", "Arquivo salvo anteriormente no servidor", 4, "ngIf"], ["class", "file-pill", 4, "ngIf"], ["pInputText", "", "type", "text", "placeholder", "Endere\u00E7o / URL", "formControlName", "url", 1, "form-input"], ["class", "error-msg field--full", "style", "margin-top: -1rem", 4, "ngIf"], ["title", "Arquivo salvo anteriormente no servidor", 1, "file-pill", "file-pill--salvo"], ["alt", "", "aria-hidden", "true", 1, "pi", "pi-file"], [1, "file-pill__name"], ["type", "button", "aria-label", "Remover arquivo salvo", "title", "Substituir arquivo", 1, "file-pill__remove", 3, "click"], [1, "pi", "pi-trash", 2, "font-size", "1.6rem", "color", "#5E6C84"], [1, "file-pill"], ["aria-hidden", "true", 1, "pi", "pi-file", "file-pill__icon"], ["type", "button", "aria-label", "Remover arquivo", "title", "Remover", 1, "file-pill__remove", 3, "click"], ["width", "24", "height", "24", "viewBox", "0 0 24 24", "fill", "none", "xmlns", "http://www.w3.org/2000/svg"], ["d", "M18 6L6 18M6 6L18 18", "stroke", "#5E6C84", "stroke-width", "2", "stroke-linecap", "round", "stroke-linejoin", "round"], [1, "error-msg", "field--full", 2, "margin-top", "-1rem"], [1, "custom-header"], [1, "delete-title"], ["type", "button", 1, "custom-close-btn", 3, "click"], ["src", "assets/images/close.svg", "alt", "Fechar"], ["styleClass", "btn-cancelar", 3, "onClick", "label"]],
       template: function DadosRecursosComponent_Template(rf, ctx) {
         if (rf & 1) {
           _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 0)(1, "div", 1)(2, "div", 2)(3, "div", 3);
@@ -3035,32 +3169,34 @@ class DadosRecursosComponent {
           _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](11, " Adicionar Dados e Recursos ");
           _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()();
           _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](12, "div", 7);
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](13, DadosRecursosComponent_div_13_Template, 40, 27, "div", 8);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](13, DadosRecursosComponent_div_13_Template, 11, 4, "div", 8)(14, DadosRecursosComponent_div_14_Template, 41, 28, "div", 9);
           _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()();
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](14, "p-dialog", 9);
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtwoWayListener"]("visibleChange", function DadosRecursosComponent_Template_p_dialog_visibleChange_14_listener($event) {
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](15, "p-dialog", 10);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtwoWayListener"]("visibleChange", function DadosRecursosComponent_Template_p_dialog_visibleChange_15_listener($event) {
             _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtwoWayBindingSet"](ctx.dialogVisible, $event) || (ctx.dialogVisible = $event);
             return $event;
           });
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](15, DadosRecursosComponent_ng_template_15_Template, 5, 1, "ng-template", 10);
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](16, "div", 11)(17, "p", 12);
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](18);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](16, DadosRecursosComponent_ng_template_16_Template, 5, 1, "ng-template", 11);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](17, "div", 12)(18, "p", 13);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](19);
           _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](19, "div", 13);
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](20, DadosRecursosComponent_p_button_20_Template, 1, 1, "p-button", 14);
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](21, "p-button", 15);
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("onClick", function DadosRecursosComponent_Template_p_button_onClick_21_listener() {
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](20, "div", 14);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](21, DadosRecursosComponent_p_button_21_Template, 1, 1, "p-button", 15);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](22, "p-button", 16);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("onClick", function DadosRecursosComponent_Template_p_button_onClick_22_listener() {
             return ctx.onDialogConfirm();
           });
           _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()()()();
         }
         if (rf & 2) {
           _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](7);
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("disabled", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpipeBind1"](8, 15, ctx.podeEditarRecursos$) !== true);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("disabled", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpipeBind1"](8, 16, ctx.podeEditarRecursos$) !== true);
           _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](6);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx.versao === "b" && ctx.temRecursoApi);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
           _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngForOf", ctx.items.controls)("ngForTrackBy", ctx.trackByIndex);
           _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵstyleMap"](_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](17, _c0));
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵstyleMap"](_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](18, _c0));
           _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtwoWayProperty"]("visible", ctx.dialogVisible);
           _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("modal", true)("closable", false)("draggable", false)("resizable", false)("baseZIndex", 11000);
           _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](4);
@@ -3071,7 +3207,7 @@ class DadosRecursosComponent {
           _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("label", ctx.dialogConfig.confirmLabel)("styleClass", ctx.dialogMode === "confirm-delete" ? "btn-confirmar-verde" : "btn-confirmar-verde");
         }
       },
-      dependencies: [_angular_common__WEBPACK_IMPORTED_MODULE_7__.NgForOf, _angular_common__WEBPACK_IMPORTED_MODULE_7__.NgIf, _angular_forms__WEBPACK_IMPORTED_MODULE_0__.DefaultValueAccessor, _angular_forms__WEBPACK_IMPORTED_MODULE_0__.CheckboxControlValueAccessor, _angular_forms__WEBPACK_IMPORTED_MODULE_0__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_0__.NgControlStatusGroup, _angular_forms__WEBPACK_IMPORTED_MODULE_0__.FormGroupDirective, _angular_forms__WEBPACK_IMPORTED_MODULE_0__.FormControlName, primeng_inputtext__WEBPACK_IMPORTED_MODULE_8__.InputText, primeng_dropdown__WEBPACK_IMPORTED_MODULE_9__.Dropdown, primeng_api__WEBPACK_IMPORTED_MODULE_10__.PrimeTemplate, primeng_dialog__WEBPACK_IMPORTED_MODULE_11__.Dialog, primeng_button__WEBPACK_IMPORTED_MODULE_12__.Button, _angular_common__WEBPACK_IMPORTED_MODULE_7__.AsyncPipe],
+      dependencies: [_angular_common__WEBPACK_IMPORTED_MODULE_8__.NgForOf, _angular_common__WEBPACK_IMPORTED_MODULE_8__.NgIf, _angular_forms__WEBPACK_IMPORTED_MODULE_0__.DefaultValueAccessor, _angular_forms__WEBPACK_IMPORTED_MODULE_0__.CheckboxControlValueAccessor, _angular_forms__WEBPACK_IMPORTED_MODULE_0__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_0__.NgControlStatusGroup, _angular_forms__WEBPACK_IMPORTED_MODULE_0__.FormControlDirective, _angular_forms__WEBPACK_IMPORTED_MODULE_0__.FormGroupDirective, _angular_forms__WEBPACK_IMPORTED_MODULE_0__.FormControlName, primeng_inputtext__WEBPACK_IMPORTED_MODULE_9__.InputText, primeng_dropdown__WEBPACK_IMPORTED_MODULE_10__.Dropdown, primeng_api__WEBPACK_IMPORTED_MODULE_11__.PrimeTemplate, primeng_dialog__WEBPACK_IMPORTED_MODULE_12__.Dialog, primeng_button__WEBPACK_IMPORTED_MODULE_13__.Button, _angular_common__WEBPACK_IMPORTED_MODULE_8__.AsyncPipe],
       styles: ["@charset \"UTF-8\";\n*[_ngcontent-%COMP%], \n*[_ngcontent-%COMP%]::before, \n*[_ngcontent-%COMP%]::after {\n  box-sizing: border-box;\n}\n\n.cfg[_ngcontent-%COMP%] {\n  background: #fff;\n  border: 1px solid #e5e7eb;\n  border-radius: 10px;\n  padding: 22px;\n  margin-bottom: 2rem;\n}\n\n.cfg__head[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 2.4rem;\n  margin-bottom: 2.4rem;\n}\n\n.cfg__text[_ngcontent-%COMP%] {\n  flex: 1;\n  padding-right: 2rem;\n}\n\n.cfg__title[_ngcontent-%COMP%] {\n  font-size: 2rem;\n  font-weight: 600;\n  color: #333;\n  margin-bottom: 0.6rem;\n}\n\n.cfg__subtitle[_ngcontent-%COMP%] {\n  font-size: 1.4rem;\n  color: #666;\n  line-height: 1.5;\n  margin: 0;\n}\n\n.cfg__add[_ngcontent-%COMP%] {\n  background: #038e57;\n  color: #fff;\n  border: 0;\n  height: 44px;\n  padding: 0 2.4rem;\n  border-radius: 0.6rem;\n  font-weight: 500;\n  font-size: 1.4rem;\n  cursor: pointer;\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 0.8rem;\n  box-shadow: 0 4px 12px rgba(3, 142, 87, 0.15);\n  white-space: nowrap;\n  flex-shrink: 0;\n  transition: background-color 0.2s, transform 0.1s;\n}\n.cfg__add[_ngcontent-%COMP%]:hover {\n  background: rgb(2.4724137931, 117.0275862069, 71.7);\n  transform: translateY(-1px);\n}\n\n.cfg__plus[_ngcontent-%COMP%] {\n  font-size: 2rem;\n  font-weight: 400;\n  line-height: 0;\n  position: relative;\n  top: -1px;\n}\n\n.cfg__list[_ngcontent-%COMP%] {\n  display: grid;\n  gap: 16px;\n}\n\n.field-card[_ngcontent-%COMP%] {\n  display: flex;\n  border: 2px solid #d9d9d9;\n  border-left: none;\n  border-radius: 10px;\n  background: #fff;\n  overflow: hidden;\n}\n\n.field-card__left-bar[_ngcontent-%COMP%] {\n  width: 4px;\n  background: #d9d9d9;\n  flex-shrink: 0;\n  transition: background-color 0.2s;\n}\n\n.field-card[_ngcontent-%COMP%]:hover   .field-card__left-bar[_ngcontent-%COMP%] {\n  background: #038e57;\n}\n\n.field-card--principal[_ngcontent-%COMP%]   .field-card__left-bar[_ngcontent-%COMP%] {\n  width: 6px;\n}\n\n.field-card__main[_ngcontent-%COMP%] {\n  display: flex;\n  flex: 1;\n  padding: 24px;\n  gap: 24px;\n  align-items: flex-start;\n}\n\n.field-card__content[_ngcontent-%COMP%] {\n  flex: 1;\n  display: flex;\n  flex-direction: column;\n  gap: 1.6rem;\n  min-width: 0;\n}\n\n.field-grid[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: 1fr 260px;\n  gap: 1.6rem;\n  align-items: flex-end;\n}\n\n.field-card__body[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: 1fr 1fr;\n  gap: 1.6rem;\n  align-items: flex-end;\n}\n\n.row-3[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: 1fr 1fr 260px;\n  gap: 1.6rem;\n  align-items: flex-end;\n}\n\n.field--full[_ngcontent-%COMP%] {\n  grid-column: 1/-1;\n}\n\n.form-field[_ngcontent-%COMP%] {\n  display: flex;\n  flex-direction: column;\n  gap: 0.8rem;\n}\n\n.form-label[_ngcontent-%COMP%] {\n  font-size: 1.4rem;\n  font-weight: 500;\n  color: #36434d;\n}\n\n.req[_ngcontent-%COMP%] {\n  color: #c0392b;\n  margin-right: 0.2rem;\n}\n\n.form-input[_ngcontent-%COMP%] {\n  width: 100%;\n  height: 4.4rem; \n\n  padding: 0 1.2rem;\n  border: 0.1rem solid #c5d3de;\n  border-radius: 0.4rem;\n  font-size: 1.4rem;\n  color: #36434d;\n  background: #fff;\n  transition: border-color 0.2s;\n  font-family: inherit;\n}\n.form-input[_ngcontent-%COMP%]::placeholder {\n  color: #8c9aab;\n}\n.form-input[_ngcontent-%COMP%]:focus {\n  outline: none;\n  border-color: #038e57;\n  box-shadow: 0 0 0 0.2rem rgba(3, 142, 87, 0.12);\n}\n.form-input--gray[_ngcontent-%COMP%] {\n  background-color: #f3f4f6;\n}\n\n.chk[_ngcontent-%COMP%] {\n  display: inline-flex;\n  align-items: center;\n  gap: 8px;\n  font-size: 1.4rem;\n  color: #4b465c;\n  height: 4.4rem;\n  margin: 0;\n  cursor: pointer;\n  white-space: nowrap;\n}\n.chk[_ngcontent-%COMP%]   input[type=checkbox][_ngcontent-%COMP%] {\n  appearance: none;\n  -webkit-appearance: none;\n  width: 18px;\n  height: 18px;\n  border: 2px solid #cbd5e1;\n  border-radius: 3px;\n  background: #fff;\n  display: inline-grid;\n  place-content: center;\n  margin: 0;\n  cursor: pointer;\n}\n.chk[_ngcontent-%COMP%]   input[type=checkbox][_ngcontent-%COMP%]::after {\n  content: \"\";\n  width: 10px;\n  height: 10px;\n  transform: scale(0);\n  transition: transform 0.12s ease;\n  background: #038e57;\n  border-radius: 2px;\n}\n.chk[_ngcontent-%COMP%]   input[type=checkbox][_ngcontent-%COMP%]:checked {\n  border-color: #038e57;\n}\n.chk[_ngcontent-%COMP%]   input[type=checkbox][_ngcontent-%COMP%]:checked::after {\n  transform: scale(1);\n}\n\n.field-card__actions[_ngcontent-%COMP%] {\n  flex-shrink: 0;\n  margin-top: 2.6rem;\n}\n\n.icon-btn[_ngcontent-%COMP%] {\n  width: 44px;\n  height: 44px;\n  border: none;\n  background: #fff;\n  cursor: pointer;\n  border-radius: 8px;\n  display: grid;\n  place-items: center;\n  padding: 0;\n}\n.icon-btn[_ngcontent-%COMP%]:hover {\n  background: #fff5f5;\n}\n.icon-btn__icon[_ngcontent-%COMP%] {\n  width: 2rem;\n  display: block;\n}\n\n  .dialog-delete-conjunto .p-dialog-header {\n  padding: 2.4rem 2.4rem 1.6rem 2.4rem !important;\n  border-bottom: 1px solid #e2e8f0 !important;\n  border-radius: 8px 8px 0 0 !important;\n  display: block !important;\n  background: #ffffff !important;\n}\n  .dialog-delete-conjunto .p-dialog-content {\n  padding: 2.4rem !important;\n  border-radius: 0 0 8px 8px !important;\n  background: #ffffff !important;\n}\n  .dialog-delete-conjunto .p-dialog {\n  border-radius: 8px !important;\n  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15) !important;\n}\n\n.custom-header[_ngcontent-%COMP%] {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  width: 100%;\n  padding: 28px 32px;\n}\n\n.delete-title[_ngcontent-%COMP%] {\n  font-size: 2.4rem;\n  font-weight: 700;\n  color: #23272f;\n  line-height: 1.2;\n}\n\n.custom-close-btn[_ngcontent-%COMP%] {\n  background: transparent;\n  border: none;\n  cursor: pointer;\n  padding: 0;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  transition: opacity 0.2s;\n}\n.custom-close-btn[_ngcontent-%COMP%]   img[_ngcontent-%COMP%] {\n  width: 24px;\n  height: 24px;\n}\n.custom-close-btn[_ngcontent-%COMP%]:hover {\n  opacity: 0.6;\n}\n\n.delete-dialog-content[_ngcontent-%COMP%] {\n  padding: 28px 36px 32px;\n  min-height: 170px;\n  box-sizing: border-box;\n  display: flex;\n  flex-direction: column;\n  justify-content: space-between;\n}\n\n.delete-message[_ngcontent-%COMP%] {\n  margin: 0;\n  font-size: 1.8rem;\n  line-height: 1.35;\n  color: #3a4756;\n  max-width: 1100px;\n}\n\n.delete-actions[_ngcontent-%COMP%] {\n  display: flex;\n  justify-content: flex-end;\n  gap: 24px;\n  margin-top: 40px;\n  flex-wrap: nowrap;\n}\n\n  p-button.btn-cancelar .p-button, \n  .p-button.btn-cancelar {\n  background: #ffffff !important;\n  border: 1px solid #038e57 !important;\n  color: #038e57 !important;\n  padding: 0 2.4rem !important;\n  height: 40px !important;\n  border-radius: 4px !important;\n  font-size: 1.4rem !important;\n  font-weight: 600 !important;\n  transition: all 0.2s !important;\n}\n  p-button.btn-cancelar .p-button:hover, \n  .p-button.btn-cancelar:hover {\n  background: rgba(3, 142, 87, 0.05) !important;\n}\n\n  p-button.btn-confirmar-verde .p-button, \n  .p-button.btn-confirmar-verde {\n  background: #038e57 !important;\n  border: 1px solid #038e57 !important;\n  color: #ffffff !important;\n  padding: 0 2.4rem !important;\n  height: 40px !important;\n  min-width: 164px !important;\n  border-radius: 4px !important;\n  font-size: 1.4rem !important;\n  font-weight: 600 !important;\n  transition: all 0.2s !important;\n}\n  p-button.btn-confirmar-verde .p-button:hover, \n  .p-button.btn-confirmar-verde:hover {\n  background: rgb(2.4724137931, 117.0275862069, 71.7) !important;\n  border-color: rgb(2.4724137931, 117.0275862069, 71.7) !important;\n}\n\n.error-msg[_ngcontent-%COMP%] {\n  color: #ea5455;\n  font-size: 1.2rem;\n  font-weight: 500;\n  margin-top: 0.2rem;\n  display: block;\n  animation: _ngcontent-%COMP%_fadeIn 0.3s ease-in-out;\n}\n\n@keyframes _ngcontent-%COMP%_fadeIn {\n  from {\n    opacity: 0;\n    transform: translateY(-4px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}\n.form-input.is-invalid[_ngcontent-%COMP%] {\n  border-color: #ea5455 !important;\n  box-shadow: 0 0 0 0.2rem rgba(234, 84, 85, 0.1) !important;\n}\n\n.upload-btn.is-invalid-border[_ngcontent-%COMP%] {\n  border-color: #ea5455 !important;\n  color: #ea5455 !important;\n  background-color: rgba(234, 84, 85, 0.03);\n}\n.upload-btn.is-invalid-border[_ngcontent-%COMP%]   .upload-btn__icon[_ngcontent-%COMP%] {\n  filter: invert(41%) sepia(85%) saturate(1512%) hue-rotate(326deg) brightness(98%) contrast(92%);\n}\n\n@media (max-width: 960px) {\n  .cfg__head[_ngcontent-%COMP%] {\n    flex-direction: column;\n    align-items: stretch;\n  }\n  .cfg__add[_ngcontent-%COMP%] {\n    width: 100%;\n    justify-content: center;\n  }\n  .field-card__main[_ngcontent-%COMP%] {\n    flex-direction: column;\n    padding: 16px;\n    gap: 16px;\n  }\n  .field-card__actions[_ngcontent-%COMP%] {\n    align-self: flex-end;\n    margin-top: 0;\n  }\n  .field-grid[_ngcontent-%COMP%], \n   .field-card__body[_ngcontent-%COMP%], \n   .row-3[_ngcontent-%COMP%] {\n    grid-template-columns: 1fr;\n  }\n}\n.upload-row[_ngcontent-%COMP%] {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  gap: 1.2rem;\n  width: 100%;\n}\n\n.upload-btn[_ngcontent-%COMP%] {\n  height: 4.4rem;\n  padding: 0 2rem;\n  border: 1.5px dashed #d9d9d9;\n  border-radius: 6px;\n  cursor: pointer;\n  background: #fff;\n  font-size: 1.4rem;\n  color: #646464;\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 1rem;\n  transition: all 0.2s;\n  flex-shrink: 0;\n}\n.upload-btn[_ngcontent-%COMP%]:hover {\n  border-color: #038e57;\n  background: #f4fbf8;\n  color: #038e57;\n}\n.upload-btn__icon[_ngcontent-%COMP%] {\n  width: 1.8rem;\n  height: 1.8rem;\n  display: block;\n}\n\n.file-pill[_ngcontent-%COMP%] {\n  display: inline-flex;\n  align-items: center;\n  gap: 1.2rem;\n  padding: 0.8rem 1.6rem 0.8rem 1.2rem;\n  background-color: #ffffff;\n  border: 1px solid #c5d3de;\n  border-radius: 0.6rem;\n  height: 4.4rem;\n  max-width: 100%;\n}\n.file-pill__icon[_ngcontent-%COMP%] {\n  width: 2.4rem;\n  height: 2.4rem;\n  flex-shrink: 0;\n}\n.file-pill__name[_ngcontent-%COMP%] {\n  font-size: 1.6rem;\n  color: #36434d;\n  font-weight: 400;\n  max-width: 200px;\n  white-space: nowrap;\n  overflow: hidden;\n  text-overflow: ellipsis;\n}\n.file-pill__remove[_ngcontent-%COMP%] {\n  background: transparent !important;\n  border: none !important;\n  box-shadow: none !important;\n  cursor: pointer;\n  padding: 0;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  margin-left: 0.4rem;\n  transition: opacity 0.2s ease, transform 0.1s;\n}\n.file-pill__remove[_ngcontent-%COMP%]:hover {\n  opacity: 0.6;\n  transform: scale(1.05);\n}\n.file-pill__remove[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 2.4rem;\n  height: 2.4rem;\n}\n\n@media (max-width: 768px) {\n  .cfg__text[_ngcontent-%COMP%] {\n    padding-right: 0;\n  }\n}\n@media (max-width: 1400px) {\n  .row-3[_ngcontent-%COMP%] {\n    grid-template-columns: 1fr 1fr;\n  }\n  .row-3[_ngcontent-%COMP%]    > .form-field[_ngcontent-%COMP%]:nth-child(3) {\n    grid-column: 1/-1;\n    justify-content: flex-start !important;\n  }\n}\n.row-tipo-formato[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: 1fr 1fr;\n  gap: 1.6rem;\n  align-items: flex-end;\n}\n\n.formato-bi-row[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  gap: 1.2rem;\n}\n.formato-bi-row[_ngcontent-%COMP%]   p-dropdown[_ngcontent-%COMP%] {\n  flex: 1;\n  min-width: 0;\n}\n.formato-bi-row[_ngcontent-%COMP%]   .chk[_ngcontent-%COMP%] {\n  flex-shrink: 0;\n  white-space: nowrap;\n}\n\n  p-dropdown.ng-dirty.ng-invalid > .p-dropdown, \n  p-dropdown .p-dropdown.p-invalid {\n  border-color: #c0392b;\n}\n  .p-dropdown {\n  width: 100%;\n  height: 4.4rem;\n  border: 0.1rem solid #c5d3de;\n  border-radius: 0.4rem;\n  background: #fff;\n  transition: border-color 0.2s;\n}\n  .p-dropdown:not(.p-disabled):hover {\n  border-color: #c5d3de;\n}\n  .p-dropdown.p-focus {\n  outline: none;\n  border-color: #038e57;\n  box-shadow: 0 0 0 0.2rem rgba(3, 142, 87, 0.12);\n}\n  .p-dropdown .p-select-label {\n  font-size: 1.4rem;\n  font-weight: 400 !important;\n  color: #36434d;\n  font-family: inherit;\n  padding: 0 1.2rem;\n  line-height: 4.2rem;\n}\n  .p-dropdown .p-select-label.p-placeholder {\n  color: #8c9aab;\n  font-weight: 400 !important;\n}\n  .p-dropdown .p-select-dropdown {\n  width: 3.2rem;\n  color: #36434d;\n}\n  .p-dropdown.p-disabled {\n  background: #f3f4f6;\n  opacity: 1;\n}\n  .p-dropdown.p-disabled .p-select-label {\n  color: #8c9aab;\n}\n\n.tipo-formato-row[_ngcontent-%COMP%] {\n  display: flex;\n  flex-direction: row;\n  align-items: flex-start;\n  gap: 1.6rem;\n  flex-wrap: nowrap;\n}\n\n.tipo-col[_ngcontent-%COMP%] {\n  flex: 1 1 0;\n  min-width: 0;\n}\n\n.formato-col[_ngcontent-%COMP%] {\n  flex: 1 1 0;\n  min-width: 0;\n}\n\n.formato-bi-inline[_ngcontent-%COMP%] {\n  display: flex;\n  flex-direction: row;\n  align-items: center;\n  gap: 1.2rem;\n  flex-wrap: nowrap;\n}\n.formato-bi-inline[_ngcontent-%COMP%]   p-dropdown[_ngcontent-%COMP%] {\n  flex: 1 1 0;\n  min-width: 0;\n}\n.formato-bi-inline[_ngcontent-%COMP%]     p-dropdown.ng-invalid > .p-dropdown, \n.formato-bi-inline[_ngcontent-%COMP%]     p-dropdown.ng-dirty.ng-invalid > .p-dropdown, \n.formato-bi-inline[_ngcontent-%COMP%]     .p-input-filled p-dropdown.ng-dirty.ng-invalid .p-dropdown {\n  border-color: #c5d3de !important;\n  box-shadow: none !important;\n  background-color: #fff !important;\n  background-image: none !important;\n}\n.formato-bi-inline[_ngcontent-%COMP%]     p-dropdown.ng-invalid > .p-dropdown .p-select-label, \n.formato-bi-inline[_ngcontent-%COMP%]     p-dropdown.ng-dirty.ng-invalid > .p-dropdown .p-select-label, \n.formato-bi-inline[_ngcontent-%COMP%]     .p-input-filled p-dropdown.ng-dirty.ng-invalid .p-dropdown .p-select-label {\n  color: inherit !important;\n}\n.formato-bi-inline[_ngcontent-%COMP%]   .chk[_ngcontent-%COMP%] {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.6rem;\n  font-size: 1.4rem;\n  color: #36434d;\n  white-space: nowrap;\n  cursor: pointer;\n  -webkit-user-select: none;\n          user-select: none;\n  height: 4.4rem;\n  margin: 0;\n}\n\n@media (max-width: 768px) {\n  .cfg[_ngcontent-%COMP%] {\n    padding: 1.6rem;\n    border-radius: 0.8rem;\n  }\n  .cfg__head[_ngcontent-%COMP%] {\n    flex-direction: column;\n    align-items: stretch;\n    gap: 1.6rem;\n  }\n  .cfg__text[_ngcontent-%COMP%] {\n    padding-right: 0;\n  }\n  .cfg__title[_ngcontent-%COMP%] {\n    font-size: 1.8rem;\n  }\n  .cfg__subtitle[_ngcontent-%COMP%] {\n    font-size: 1.3rem;\n  }\n  .cfg__add[_ngcontent-%COMP%] {\n    width: 100%;\n    justify-content: center;\n    padding: 0 1.6rem;\n  }\n  .field-card[_ngcontent-%COMP%] {\n    flex-direction: row;\n    align-items: stretch;\n  }\n  .field-card__main[_ngcontent-%COMP%] {\n    flex-direction: column;\n    padding: 1.6rem;\n    gap: 1.6rem;\n  }\n  .field-card__content[_ngcontent-%COMP%] {\n    width: 100%;\n  }\n  .field-grid[_ngcontent-%COMP%] {\n    grid-template-columns: 1fr;\n    gap: 1.2rem;\n  }\n  .field-card__body[_ngcontent-%COMP%] {\n    grid-template-columns: 1fr;\n    gap: 1.2rem;\n  }\n  .row-3[_ngcontent-%COMP%] {\n    grid-template-columns: 1fr;\n    gap: 1.2rem;\n  }\n  .tipo-formato-row[_ngcontent-%COMP%] {\n    flex-direction: column;\n    gap: 1.2rem;\n  }\n  .tipo-col[_ngcontent-%COMP%], \n   .formato-col[_ngcontent-%COMP%] {\n    width: 100%;\n    flex: 1 1 100%;\n  }\n  .formato-bi-inline[_ngcontent-%COMP%] {\n    flex-direction: column;\n    align-items: stretch;\n    gap: 1rem;\n  }\n  .formato-bi-inline[_ngcontent-%COMP%]   .chk[_ngcontent-%COMP%] {\n    height: auto;\n    min-height: 2rem;\n    white-space: normal;\n    align-self: flex-start;\n  }\n  .upload-row[_ngcontent-%COMP%] {\n    flex-direction: column;\n    align-items: stretch;\n    gap: 1rem;\n  }\n  .upload-btn[_ngcontent-%COMP%] {\n    width: 100%;\n    justify-content: center;\n  }\n  .file-pill[_ngcontent-%COMP%] {\n    width: 100%;\n    max-width: 100%;\n  }\n  .file-pill__name[_ngcontent-%COMP%] {\n    max-width: none;\n    flex: 1;\n    min-width: 0;\n  }\n  .icon-btn[_ngcontent-%COMP%] {\n    align-self: flex-start;\n    margin-top: 0.4rem;\n  }\n  .form-label[_ngcontent-%COMP%] {\n    line-height: 1.4;\n  }\n}\n@media (max-width: 480px) {\n  .cfg[_ngcontent-%COMP%] {\n    padding: 1.2rem;\n  }\n  .field-card__main[_ngcontent-%COMP%] {\n    padding: 1.2rem;\n  }\n  .form-input[_ngcontent-%COMP%], \n     .p-dropdown {\n    height: 4.2rem;\n  }\n    .p-dropdown .p-select-label {\n    line-height: 4rem;\n    padding: 0 1rem;\n  }\n  .chk[_ngcontent-%COMP%] {\n    font-size: 1.3rem;\n  }\n  .cfg__title[_ngcontent-%COMP%] {\n    font-size: 1.6rem;\n  }\n  .cfg__subtitle[_ngcontent-%COMP%] {\n    font-size: 1.2rem;\n  }\n}\n[_nghost-%COMP%]     .custom-delete-dialog .p-dialog-header {\n  padding: 0 !important;\n  border-bottom: 1px solid #d9e2ec !important;\n}\n\n[_nghost-%COMP%]     .custom-delete-dialog .p-dialog-content {\n  padding: 0 !important;\n}\n\n.char-counter[_ngcontent-%COMP%] {\n  display: flex;\n  justify-content: flex-end;\n  margin-top: -0.2rem;\n  font-size: 1.2rem;\n  color: #64748b;\n  line-height: 1.4;\n}\n\n.char-counter--warning[_ngcontent-%COMP%] {\n  color: #b45309;\n}\n\n.char-counter--limit[_ngcontent-%COMP%] {\n  color: #c0392b;\n  font-weight: 600;\n}\n\n.contador-caracteres[_ngcontent-%COMP%] {\n  display: flex;\n  justify-content: flex-end;\n  width: 100%;\n  margin-top: 4px;\n  font-size: 12px;\n  color: #6b7280;\n}\n\n.contador-caracteres.limite-proximo[_ngcontent-%COMP%] {\n  color: #d97706;\n  font-weight: 600;\n}"]
     });
   }
@@ -8783,6 +8919,11 @@ const routes = [{
   component: _conjunto_de_dados_component__WEBPACK_IMPORTED_MODULE_21__.ConjuntoDeDadosComponent
 }, {
   path: 'inserir',
+  component: _components_inserir_conj_dados_inserir_conj_dados_component__WEBPACK_IMPORTED_MODULE_24__.InserirConjDadosComponent
+},
+// Versões para teste de usabilidade (A e B); "inserir" continua como é hoje.
+{
+  path: 'inserir/:versao',
   component: _components_inserir_conj_dados_inserir_conj_dados_component__WEBPACK_IMPORTED_MODULE_24__.InserirConjDadosComponent
 }];
 const COMPONENTS = [_conjunto_de_dados_component__WEBPACK_IMPORTED_MODULE_21__.ConjuntoDeDadosComponent, _components_listar_conj_dados_listar_conj_dados_component__WEBPACK_IMPORTED_MODULE_22__.ListarConjDadosComponent, _components_card_user_card_user_component__WEBPACK_IMPORTED_MODULE_23__.CardUserComponent, _components_inserir_conj_dados_inserir_conj_dados_component__WEBPACK_IMPORTED_MODULE_24__.InserirConjDadosComponent, _components_inserir_conj_dados_form_inserir_form_inserir_component__WEBPACK_IMPORTED_MODULE_25__.FormInserirComponent, _components_inserir_conj_dados_info_right_info_right_component__WEBPACK_IMPORTED_MODULE_26__.InfoRightComponent, _components_listar_conj_dados_confirmar_exclusao_confirmar_exclusao_component__WEBPACK_IMPORTED_MODULE_27__.ConfirmarExclusaoComponent, _components_inserir_conj_dados_dados_recursos_dados_recursos_component__WEBPACK_IMPORTED_MODULE_28__.DadosRecursosComponent, _components_configuracao_formulario_acesso_configuracao_formulario_acesso_component__WEBPACK_IMPORTED_MODULE_29__.ConfiguracaoFormularioAcessoComponent];

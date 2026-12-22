@@ -190,9 +190,21 @@ p:last-child {
     font-family: "Inter";
     font-weight: 500;
     font-style: normal;
-    src: local("Inter Bold"), local("Inter-Bold"),
-        url("../../layout/fonts/inter/Inter-Bold.woff2") format("woff2"),
-        url("../../layout/fonts/inter/Inter-Bold.woff") format("woff");
+    src: url("../../layout/fonts/inter/Inter-Medium.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Inter";
+    font-weight: 600;
+    font-style: normal;
+    src: url("../../layout/fonts/inter/Inter-SemiBold.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Inter";
+    font-weight: 700;
+    font-style: normal;
+    src: url("../../layout/fonts/inter/Inter-Bold.woff2") format("woff2");
 }
 
 @keyframes overlayEnter {
